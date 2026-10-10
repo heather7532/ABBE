@@ -53,6 +53,60 @@ If two documents ever disagree, stop and flag the conflict rather than
 silently reconciling it.  The shared architecture controls shared
 interfaces; a product specification controls a format-specific design.
 
+## Active engineering phase — October 10, 2026 owner-directed scope expansion
+
+**Cost and specify a complete, battery-powered functional ABBE 645 prototype.**
+B2/B3 remains the first viewing/focus/mirror/shutter risk-reduction bench,
+not the complete prototype or the only active costing scope.
+This owner instruction explicitly supersedes the older split-compute,
+screenless relay and dense phase-data prerequisite. Do not restore those
+assumptions from the recovered v6 or older cost tables.
+
+- One opaque primary mirror → matte focusing screen → simple fixed
+  reduction relay → one viewing CMOS above the screen.
+- One real-time MCU, bare metal/light RTOS, handles viewing, contrast/
+  peaking, overlays and mirror/shutter safety. No application processor,
+  companion MCU, complex compute power-management IC, DDR/gigabyte RAM
+  or FPGA/custom high-speed translator.
+- No separate autofocus sensor, sub-mirror, secondary linkages or
+  second-mirror stops. Primary-mirror up/down stops and sensing remain.
+- Rigid integrated high-density Micro-OLED capsule; manual optical diopter
+  retained. Standard bridges only, with exact compatibility verified.
+- Keep B2/B3 and complete-camera costs separate in `build.md`: B01–B23
+  is the bench; F01–F44 is the standalone complete-camera BOM. Never
+  add both installed totals or price a bench as a full camera.
+- The complete prototype includes CNC enclosure/integral grip, actual
+  automatic 120 transport, integrated rear screen/full controls, protected
+  removable grip battery, USB-C charging, wireless, adapter and a
+  full-645 shutter. Bare materials/2–4-layer PCBs and owner workshop
+  fabrication remain the cost basis.
+- Keep required charger/BMS/protection even though the compute PMIC
+  architecture is removed. Standard display/radio controllers are
+  peripherals, not separate camera-control/application MCUs.
+- Paid engineering is now a separate priced optional assistance package,
+  not camera parts or a turnkey outsourced-development promise. No
+  production tooling, certification campaign, outsourced yield model or
+  commercial launch framework returns to the prototype budget.
+- Separate reusable workshop investment: Nomad 4 $5,400, assembled Prusa
+  CORE One-class $1,299, cutters/workholding and basic electronics tools.
+  Fusion is a recurring license, not camera material or one-time equipment.
+
+**Engineering gates:** H563 lacks native DSI display output; the example
+ECX339A is LVDS, not MIPI. Investigate a graphics-capable single MCU such
+as U5A9 plus documented camera/display bridges, or reselect compatible
+sensor/panel interfaces. No combination is qualified yet. Low-quantity
+Sony pricing is unquoted. Screen grain rejection and film-plane agreement
+must be measured before claiming reliable focus feedback.
+
+Full-camera enclosure, transport, rear display, controls, battery/charging
+and wireless are now in the complete prototype scope, but not the bench
+subtotal. Native lenses, powered adapters, gaze/subject tracking and
+commercial lifetime/environmental qualifications stay separate. Manual
+lenses do not gain powered aperture/AF control by virtue of this scope
+expansion. Shutter speed/sync targets are explicit prototype studies,
+not established product ratings; a serviced donor is an allowed prototype
+investigation, not a production-sourcing decision.
+
 ## Current product baseline
 
 ### ABBE 645 (first candidate product)
@@ -96,17 +150,15 @@ optical, transport, ergonomics, and validation work.  Never treat the
 
 ### Exposure and viewing path
 
-- Use a **full opaque flipping reflex mirror**.
-- With the mirror down, lens light is directed through a calibrated
-  relay/reduction optical assembly to a CMOS viewing sensor.
-- With the mirror up, the path to film is fully clear; a
-  **body-integrated focal-plane shutter** exposes the film.
-- The EVF is an OLED display of the CMOS view.  A traditional
-  pentaprism/focusing screen is not required merely because the exterior
-  may resemble a prism camera.
-- Relay/viewing calibration must establish correspondence between CMOS
-  focus and the physical film plane.  This is a critical system-level
-  requirement, not a cosmetic feature.
+- Use one **full opaque flipping primary reflex mirror**.
+- Mirror down: taking lens → mirror → matte focusing screen → fixed
+  reduction relay → one viewing CMOS directly above the screen.
+- Mirror up: fully clear path → body-integrated focal-plane shutter → film.
+- The EVF displays the screen-derived CMOS image. A focusing screen is
+  required by the new baseline; a pentaprism is not.
+- Calibrate screen image plane to film plane, mirror repeatability and
+  relay mapping. Validate scene focus across the field, lenses and light
+  levels; a crisp image of matte grain is not a focus-success measurement.
 
 ### Shooting and exposure modes
 
@@ -122,46 +174,44 @@ optical, transport, ergonomics, and validation work.  Never treat the
 
 ### Electronics, firmware, and power
 
-- Use an application/imaging processor for computational work, EVF/UI,
-  AF algorithms, metadata, storage, and communication; use a separate
-  low-power real-time MCU for deterministic mirror, shutter, transport,
-  sensors, motors, and power-state control.
-- Prefer common electronic modules with stable interfaces.  Allow
-  format-specific carrier boards when connector, motor, sensor, or
-  packaging constraints require them.
-- Separate clean logic/imaging power from high-current mechanical/
-  actuator power.  A mechanical stall must not brown out the processor
-  or MCU.
-- Use removable rechargeable Li-ion packs, USB-C PD, in-camera charging,
-  protected power-path management, and electrical/thermal monitoring.
-- On transport fault, preserve roll/frame/transport state, mark position
-  uncertainty when appropriate, disable the actuator safely, and report
-  the condition.  Do not assume a fault means the user can safely
-  continue shooting.
-- Size the viewing sensor and compute for calibrated live view, focus,
-  metering, overlays, camera state, and any defined contact sheets—not
-  for high-resolution digital medium-format image processing.  An
-  APS-C-class Sony or comparable sensor is a viable study category, not
-  a frozen component choice.
-- Treat EVF quality as a central product requirement: exact format
-  framing, a large immersive apparent view, low latency, focus-assist
-  clarity, readable overlays, reliable outdoor/low-light usability, and
-  user-adjustable diopter correction.  A direct manual EVF adjustment
-  wheel/slider is the first-product baseline; menu/UI control is optional
-  only if it proves a clear benefit.  It affects the user’s view of the
-  display only and is never a substitute for film-plane/CMOS optical
-  calibration.
-- Sensor selection must verify ABBE-host-accessible dense PDAF/dual-pixel
-  or equivalent focus-confidence data at live-view rates.  Do not accept
-  an advertised AF sensor if its relevant data is locked inside a
-  vendor-only stack.
-- EVF Active Focus Point is a manual-focus-assistance study: automatic
-  active-region selection with confidence-qualified feedback, not
-  joystick-driven focus-box placement.  If it is not continuously on by
-  user setting, at least two assignable physical rear controls must be
-  able to invoke it at the eye.  Eye-presence sensing is not eye-gaze
-  tracking; gaze guidance requires separate hardware, calibration,
-  privacy, and fallback design.
+- Use **one real-time MCU** for all functions, bare metal or lightweight
+  RTOS. Separate deterministic timer/interlock paths from bounded
+  acquisition, focus/graphics and UI tasks; video DMA must not corrupt
+  shutter timing or prevent shutdown.
+- MCU candidates: graphics-capable STM32U5A9 first investigation;
+  STM32H563 only with a proved compatible reduced-memory display path.
+  Distinguish CSI-2 camera input from DSI display output. These candidates
+  require a documented camera bridge for a CSI-2 sensor.
+- Prefer stable common interfaces and simple 2–4-layer boards; prove
+  package escape/return-path feasibility. Format-specific carriers may
+  differ without adding compute tiers.
+- Budget internal RAM and optional small static SRAM/PSRAM explicitly,
+  not DDR. Do not assume a native high-density EVF frame fits SRAM or that
+  the panel can be driven at full-native 60 Hz.
+- Keep clean logic/viewing rails separate from actuator transients.
+  Simple regulators, required panel rails, current limits, watchdogs and
+  reset protection remain necessary; a stall must not brown out the MCU.
+- B2/B3 bring-up uses a protected bench supply. The complete prototype
+  must run from its protected removable grip battery and provide USB-C
+  charging; include these material costs and validate power transitions.
+- One IMX283/IMX299-class CMOS supplies the view and contrast/peaking.
+  Actual sensor mode, low-quantity supply and delivered cost remain open.
+  High megapixel recording and mandatory phase-data access are excluded.
+- Focus feedback must agree with the film plane and reject screen grain.
+  Contrast/peaking alone does not supply signed defocus, subject distance
+  or numeric DOF. Autofocus needs controllable lens movement; passive
+  manual lenses receive assistance, not automatic actuation.
+- Preserve central EVF quality: negative-size/aspect framing, immersive
+  apparent view, readable overlays, measured latency and low-light use.
+  Manual wheel/slider is the optical diopter baseline, independent of
+  screen/film-plane calibration.
+- EVF Active Focus Point selects regions automatically, not by joystick.
+  Persistent setting or at least two assignable physical rear controls
+  must invoke it at the eye. Eye presence is not eye-gaze tracking;
+  gaze and subject-recognition functions remain separate deferred studies.
+- Complete-prototype transport faults must preserve exposure/frame state, explicitly
+  mark uncertainty and safely disable actuation. The same MCU is the
+  authority; UI tasks cannot infer an ambiguous advance is safe.
 
 ### Film transport
 
@@ -220,9 +270,12 @@ optical, transport, ergonomics, and validation work.  Never treat the
   645 55–58 mm discussion is only a study range.  Validate mirror swept
   volume, rear-element clearance, shutter packaging, native-lens design,
   and adapter geometry first.
-- Exact CMOS, relay/reduction optics, calibration process, and permitted
-  focus/parallax error across lens, distance, aperture, temperature, and
-  production tolerance.
+- Exact screen/CMOS/relay prescription, grain rejection, calibration,
+  field focus error and behavior across lens, distance, aperture and
+  temperature. Simple low-cost optics have not been validated.
+- Exact single-MCU/video chain, standard bridges, panel timing/mapping,
+  framebuffer budget, supported EVF resolution/refresh and four-layer
+  package/routing feasibility. Example parts are not a purchase-ready set.
 - Shutter model and performance envelope; flash synchronization,
   maximum speed, durability, acoustic/vibration behavior, and service
   strategy are not yet specified.
@@ -249,8 +302,8 @@ optical, transport, ergonomics, and validation work.  Never treat the
    mirror, shutter, or ergonomic correctness for superficial parts
    commonality.
 3. Treat the optical chain (mount -> mirror -> shutter -> film plane;
-   mirror -> relay -> CMOS) as a coupled tolerance stack.  Any change to
-   one datum requires an alignment and calibration impact assessment.
+   mirror -> matte screen -> fixed relay -> CMOS) as a coupled tolerance
+   stack. Any datum change requires an alignment/calibration assessment.
 4. Treat 120 film as a variable physical material.  Validate transport
    with real backing paper and representative films, at beginning/middle/
    end roll radii and across temperature/humidity, not only with a fixed
@@ -286,34 +339,46 @@ optical, transport, ergonomics, and validation work.  Never treat the
     source as needed; reorganizing is not permission to simplify away a
     feature. Keep shared requirements authoritative and component research
     in the linked shortlist, with sources and qualification gaps explicit.
+    Owner-directed architecture changes are exceptions, but record exactly
+    which earlier constraints are superseded and synchronize current docs.
+13. Keep active-phase cash separate from deferred product features, owner
+    effort and reusable workshop investment. Provisional component
+    allowances are not quotations, verified functionality or a retail
+    margin calculation. Never solve an interface gap by silently restoring
+    a removed processor, second sensor/mirror or FPGA.
 
 ## Recommended next engineering artifacts
 
-These are proposed work products, not completed work:
+Current staged prototype priority:
 
-1. System requirements and verification matrix with measurable targets.
-2. 645 optical/mechanical packaging envelope and tolerance-stack study,
-   including native register tradeoffs and film-plane calibration.
-3. 120-film transport risk-reduction rig using real film/backing paper;
-   characterize linear travel, tension, slip, and fault recovery.
-4. Power budget and actuator-current transient characterization; derive
-   battery, BMS, PD, rail-isolation, and thermal requirements.
-5. Common-module interface-control documents (ICDs) for processor/MCU,
-   power, transport sensing, controls, EVF/CMOS, lens mount, and service
-   diagnostics.
-6. Structural load cases and finite-element analysis for mount, grip,
-   tripod, chassis, and adapted-lens use; convert results into prototype
-   test plans.
-7. Calibration, end-of-line test, firmware-update, fault logging, and
-   field-service strategy before locking architecture around unserviceable
-   assemblies.
+1. Obtain exact sensor/panel interface documentation and first-order
+   prices; prove one camera-bridge → MCU → display chain with test patterns.
+2. Define bounded memory, acquisition/display rate and worst-case
+   shutter-timer/interrupt/DMA behavior.
+3. Design a 645 mirror/screen/relay bench with film-plane reference and
+   fixed reduction optics; measure focus agreement and grain rejection.
+4. Build a conservative full-645-aperture shutter test mechanism;
+   instrument timing, clearance, light leaks and fault shutdown.
+5. Release small fixture revisions with datums, machining setup and
+   inspection records; use print → CNC → measure → revise loops.
+6. Integrate automatic 120 transport, full CNC enclosure, grip battery/
+   charging, rear UI and wireless; record real-film results and offline
+   operation. A populated BOM is not a functional prototype.
+7. Verify complete-camera shutter targets and measured exposure
+   uniformity; never transfer a donor's factory rating without retesting.
+
+Native-lens programs, advanced recognition and commercial qualification
+remain separate from prototype material cash. Structural/power, transport,
+storage/schema and fault-safety analysis are required as their complete
+assemblies are designed; they are not unpriced magical integrations.
 
 ## Repository conventions
 
-- Designated remote: `https://github.com/heather7532/ABBE.git`. Local Git
-  initialization is blocked by managed `.git` filesystem permissions.
-  Do not claim the remote is configured or private without verification;
-  remote configuration alone does not authorize a push or publication.
+- Verified October 10, 2026: local repository is initialized, branch is
+  `main`, and `origin` is `https://github.com/heather7532/ABBE.git`.
+  Do not repeat the obsolete “Git initialization blocked” note. Repository
+  visibility was not verified; local configuration does not establish
+  privacy. Check current status before any Git operation.
 - The project is proprietary/commercial, not open source. Preserve the
   `LICENSE` notice and third-party rights; separate signed agreements
   govern commercial grants, confidentiality, and contributor ownership.

@@ -24,10 +24,21 @@ adaptation to compromise the ABBE mount or first native optics.
 
 ## Optical and exposure system
 
-ABBE 645 uses the shared opaque flipping reflex mirror and calibrated
-CMOS relay/viewing architecture. Final exposure is through a
-body-integrated focal-plane shutter directly onto film. A conventional
-pentaprism/focusing screen is not inherently required.
+ABBE 645 uses one opaque flipping primary mirror directing light to a
+matte focusing screen, then a fixed reduction relay and one CMOS above
+the screen. One real-time MCU supplies viewing, contrast/peaking and
+mirror/shutter control. Final exposure is through a body-integrated
+focal-plane shutter directly onto film; no pentaprism or secondary AF
+sensor/sub-mirror is required.
+
+The current cost target in [build.md](build.md) is a complete functional
+645 prototype, including enclosure, automatic transport, rear display/
+controls, grip battery/charging, wireless and full-aperture shutter.
+B2/B3 is the preceding optical/electromechanical bench, not the complete
+camera budget. Screen/film-plane focus agreement, grain rejection and
+standard MCU/EVF interfaces remain validation gates. Full-camera
+shutter speed/sync targets are prototype studies, not released product
+ratings; a donor mechanism is not a production-sourcing decision.
 
 ## Film transport
 

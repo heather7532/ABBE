@@ -31,12 +31,12 @@ power, and transport components with format-specific precision mechanics.
 - Professional body targeted above USD $2,000 before lenses, with years
   of service and appropriately qualified parts—not hobby-grade production
   modules or unnecessary overbuilding.
-- Full opaque reflex mirror and calibrated reduction optics for viewing;
-  the mirror clears the film path for body focal-plane-shutter exposure.
+- One opaque primary mirror, matte focusing screen and fixed reduction
+  relay to one viewing CMOS; mirror clears the film path for exposure.
 - High-quality integrated OLED EVF, manual optical diopter adjustment,
   integrated rear display, and common physical controls across formats.
-- Automatic manual-focus assistance is a study gated on accessible sensor
-  focus data and film-plane calibration; normal use is not joystick-driven.
+- Automatic manual-focus assistance is a contrast/peaking study gated on
+  screen-grain rejection and film-plane calibration; not joystick-driven.
 - Automatic forward-only 120 transport with actual linear-motion sensing,
   honest position uncertainty, and fault-safe MCU control.
 - CNC-machined 6061-T6 primary chassis with integral structural grip and
@@ -44,6 +44,36 @@ power, and transport components with format-specific precision mechanics.
   and rechargeable inside the grip.
 - Selected legacy-lens adapters support 645 testing before native lenses
   are ready; native optics and mount integrity retain priority.
+
+## Current build phase and budget
+
+October 10, 2026 scope expansion: **complete battery-powered ABBE 645
+functional prototype**, preceded by the B2/B3 risk-reduction bench.
+One real-time MCU and one screen-reading sensor remain the architecture;
+no application processor, DDR, separate AF sensor/sub-mirror or FPGA.
+
+The full prototype budget now includes CNC enclosure/integral grip,
+automatic 120 transport, rear screen/controls, protected removable battery,
+USB-C charging, wireless, adapter and a full-645 shutter mechanism.
+
+Provisional best guesses from [build.md](build.md):
+
+| Outlay | USD, before tax |
+| --- | ---: |
+| Complete prototype parts/accessories | $2,877 |
+| Complete prototype cash, with reserve/trials/testing/shipping | $4,206 |
+| Reusable workshop equipment | $8,619 |
+| Workshop initialization and first-year Fusion | $9,699 |
+| Complete prototype plus new workshop, owner implementation | $13,905 |
+| Optional targeted paid engineering, 80 review/support hours | $10,000 |
+
+B2/B3 alone remains $1,010 parts / $1,222 cash; **do not add that entire
+subtotal to the standalone full-camera ledger**. Camera figures are
+unverified estimates, not a qualified BOM. The shutter budget assumes a
+serviced 645 donor investigation, not a newly quoted commercial-rated
+module or validated professional lifetime. Owner implementation is
+excluded labor cash, not zero effort; turnkey outsourced engineering
+is not included in the optional review package.
 
 ## Status and contribution rules
 
@@ -65,16 +95,9 @@ The URL alone does not establish privacy. Publishing, pushing, vendor
 uploads, or cloud-CAD synchronization of proprietary material require
 explicit authorization; adding a remote does not authorize a push.
 
-The current managed workspace blocks creation of `.git`. Once Git
-metadata writes are permitted, initialize and configure locally with:
-
-```bash
-git init -b main
-git remote add origin https://github.com/heather7532/ABBE.git
-```
-
-Do not run `remote add` if `origin` already exists; inspect it first.
-These commands do not commit or push project files.
+Local Git is initialized on `main`, with the above `origin` verified
+October 10, 2026. Check current status rather than rerunning initialization
+or adding an existing remote. Remote visibility is not yet verified.
 
 ## License
 

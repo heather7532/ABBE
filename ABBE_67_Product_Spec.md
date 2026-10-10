@@ -20,11 +20,15 @@ design and a native-lens-first product identity.
 
 ## Optical and exposure system
 
-ABBE 67 uses the shared opaque flipping reflex mirror and calibrated
-CMOS relay/viewing architecture. Final exposure is through a
-body-integrated focal-plane shutter directly onto film. The EVF housing
-may resemble a prism housing externally, but a conventional
-pentaprism/focusing screen is not inherently required.
+ABBE 67 follows the shared single-primary-mirror → matte focusing screen
+→ fixed reduction relay → one viewing CMOS architecture, controlled by
+one real-time MCU. Final exposure is through a body-integrated focal-plane
+shutter directly onto film. A focusing screen is required by the current
+baseline; a pentaprism, separate AF sensor and sub-mirror are not.
+
+This remains a deferred format study. The active B2/B3 bench and its
+costs in [build.md](build.md) prove the 645 path first; 67 screen/relay,
+mirror, shutter and packaging geometry require their own validation.
 
 The nominal 56 x 70 mm frame has an approximately 89.6 mm diagonal;
 native lenses must cover that image circle with appropriate engineering

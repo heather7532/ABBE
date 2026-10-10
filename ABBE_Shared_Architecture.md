@@ -19,7 +19,7 @@ The final photograph is exposed directly onto 120 film.
 | [4. Viewing and focus](#4-viewing-and-focus) | EVF, diopter, Active Focus Point, rear screen, and software. |
 | [5. Exposure assistance](#5-exposure-assistance) | Film-aware preview, DOF, reciprocity, and mirror settling. |
 | [6. Film transport](#6-film-transport) | Spools, wind motor, sensing, sequencing, and fault recovery. |
-| [7. Electronics and power](#7-electronics-and-power) | Processor / MCU ownership, compute budgets, battery, and charging. |
+| [7. Electronics and power](#7-electronics-and-power) | Single-MCU ownership, compute budgets, battery, and charging. |
 | [8. Structure and manufacture](#8-structure-and-manufacture) | Chassis, structural grip, panels, CNC, thermal, and RF rules. |
 | [9. Lens platform](#9-lens-platform) | Mount, protocol, calibration, adapters, and design rights. |
 | [10. Film data and connectivity](#10-film-data-and-connectivity) | Profiles, rolls, frames, contact sheets, metadata, and external systems. |
@@ -33,6 +33,42 @@ has not passed ABBE qualification merely because it appears in a table.
 Product-specific dimensions remain in the 645 and 67 specifications.
 
 ## 1. Platform rules
+
+### Active target: complete prototype, staged through B2/B3
+
+Owner scope expansion — October 10, 2026. Cost a complete battery-powered
+ABBE 645 prototype in an independent workshop. B2/B3 proves the view/
+focus/mirror/shutter chain first; it is not the complete-camera estimate.
+[build.md](build.md) holds separate nonadditive B (bench) and F (complete
+prototype) ledgers, optional paid assistance and reusable workshop costs.
+
+- One primary mirror → matte focusing screen → fixed reduction relay →
+  one viewing CMOS. No secondary AF sensor or sub-mirror.
+- One real-time MCU, bare metal/light RTOS, for view, contrast/peaking,
+  overlays, UI, actuation and state. No application processor, separate
+  camera-control MCU, compute module, DDR or FPGA/custom translation.
+- Integrated rigid high-density Micro-OLED/manual-diopter capsule plus
+  rear display. Standard display controllers and radio peripherals are
+  permitted; they do not become another camera application processor.
+- Complete CNC enclosure/integral grip, automatic 120 transport, full
+  controls, protected removable battery, USB-C charging and wireless are
+  **now costed prototype assemblies**, not omitted backlog.
+- Raw 6061-T6, simple hardware, owner-operated CNC/printing and feasible
+  2–4-layer boards remain the material basis. No mass-production tooling,
+  certification campaign or outsourced yield framework is included.
+- Shutter full-aperture/speed/sync targets require actual installed tests.
+  A serviced donor may prove a prototype; it is not a qualified new
+  commercial supply or a transferred professional lifetime rating.
+
+Native lenses, powered adapters, gaze/subject recognition and commercial
+lifetime/environmental qualifications remain separate. M and stopped-down
+Av are available on a passive lens; Tv/P require qualified aperture
+control. Other functions must fit the one-MCU budget or return for owner
+review—older compute assumptions are not grandfathered in.
+
+This scope expansion retains the single-MCU/screen-reading reset and
+supersedes bench-only costing. It establishes no validated hardware or
+firmware performance.
 
 ### Product and quality baseline
 
@@ -64,8 +100,8 @@ differ without changing the module's contract.
 
 | Assembly | Intended reuse | Format-specific allowance |
 | --- | --- | --- |
-| Electronics core | Processor, separate MCU, memory/storage, communications, base power interfaces. | Carrier board, connectors, cooling path, and harness. |
-| Viewing system | Qualified CMOS technology, relay principles, processing, and calibration methods. | Relay prescription, alignment carrier, image mapping, and mirror geometry. |
+| Electronics core | One real-time MCU, bounded memory/storage, base power interfaces and MCU-hosted communications. | Carrier board, connectors, cooling path, and harness. |
+| Viewing system | One screen-reading CMOS, matte-screen/relay principles, processing, and calibration methods. | Relay prescription, alignment carrier, image mapping, and mirror geometry. |
 | Displays and controls | EVF/rear-display modules where practical; common software and logical controls. | Eyepiece housing, display location, control placement, and flex routing. |
 | Transport | Sensing technology, control electronics, spool/roller parts where qualified. | Film path, frame distance, tension calibration, gearing, and motor torque. |
 | Lens interface | Electrical protocol and compatible contact system. | Final mechanical geometry remains subject to format coverage and clearance studies. |
@@ -174,12 +210,14 @@ its location changed.
 
 | State | Optical path | System behavior |
 | --- | --- | --- |
-| Viewing — mirror down | Taking lens → full opaque mirror → calibrated relay/reduction optics → CMOS. | Live view, AF/manual-focus assistance, metering, exposure analysis, DOF viewing, and optional reference images. |
+| Viewing — mirror down | Taking lens → full opaque primary mirror → matte focusing screen → fixed reduction relay → one CMOS above the screen. | Live view, AF/manual-focus assistance, metering, exposure analysis, DOF viewing, and optional reference images. |
 | Exposure — mirror up | Taking lens → body focal-plane shutter → film. | Mirror fully clears the path; film receives exposure with no permanent beam-splitter loss. |
 | Post-exposure | Shutter protects film; mechanism returns to its defined state. | MCU coordinates transport and reports readiness to the UI. |
 
-The OLED EVF displays the CMOS image. Conventional pentaprism/focusing
-screen hardware is not inherently required.
+The CMOS images the matte screen, and the OLED EVF displays that image.
+The focusing screen is now required; a pentaprism is not. There is no
+separate autofocus sensor, sub-mirror, linkage or second-mirror stop set.
+Primary-mirror up/down stops and position sensing remain essential.
 
 ### Precision assemblies
 
@@ -188,7 +226,8 @@ screen hardware is not inherently required.
 | Opaque reflex mirror | Substrate/mount, pivots/bearings, actuator, position sensing, stops, damping, light control. | Repeatable down-position viewing geometry; full up-position clearance; service/calibration provisions. |
 | Focal-plane shutter | Mechanism, actuation, timing feedback where required, seals, electrical interface. | Controlled references to film plane/mount; verified timing; defined replacement procedure. Technology and performance envelope remain open. |
 | Film gate / pressure system | Aperture mask, film-plane datum, pressure/flattening system, rails, stray-light control. | Format-specific dimensions and geometry; actual film/backing-paper validation; cleaning access; anti-scratch/anti-static treatments where justified. |
-| Relay / CMOS | Reduction optics, sensor/carrier, alignment references, seals, thermal path. | Film-plane focus correspondence, centering, tilt, light sealing, stable calibration, and service without user optical alignment. |
+| Matte focusing screen | Screen, holder/shims, image-plane datum, stray-light control. | Taking-lens image plane equivalent to film plane; full-field flatness; measured texture/light-loss effects. |
+| Relay / CMOS | Simple fixed reduction lens, one sensor above screen, carrier, references and light control. | Image the complete screen, not a separate AF path; centering/tilt, calibrated mapping and sufficient scene detail above screen texture. |
 
 These assemblies use controlled chassis interfaces. Exterior covers do
 not establish their precision relationships.
@@ -197,7 +236,7 @@ not establish their precision relationships.
 
 | Path | Relationship to verify |
 | --- | --- |
-| Viewing / AF | Lens mount → mirror → relay → CMOS. |
+| Viewing / AF | Lens mount → primary mirror → focusing-screen image plane → fixed relay → CMOS. |
 | Film exposure | Lens mount → shutter → physical film plane. |
 | Cross-path | An in-focus sensor indication must correspond to focus on film. |
 
@@ -209,6 +248,11 @@ not establish their precision relationships.
   inserts are allowed where wear, service, or process control justify them.
 - Plan reference gauges, fixtures, calibration software, and acceptance
   limits alongside the optical assembly.
+- Compare a taking-lens image at the film datum with the screen-derived
+  indication across the field. Then vary taking-lens focus while the relay
+  stays fixed: the metric must track scene detail, not constant screen grain.
+- Measure screen light loss/diffusion, relay vignetting and aperture behavior.
+  A simple inexpensive relay is a hypothesis, not an approved prescription.
 
 **Candidates:** [relay, mirror, shutter, and gate approaches](ABBE_Component_Candidates.md#optical-and-exposure-assemblies).
 
@@ -216,33 +260,40 @@ not establish their precision relationships.
 
 ### CMOS sensor selection
 
-The sensor is an instrument for framing, focus, metering, exposure
-preview, and optional modest contact sheets.
+One low-cost CMOS above the screen supplies both live view and
+contrast-detect/peaking data to the MCU. Sony IMX283/IMX299-class devices
+are investigation candidates, not frozen parts or proven inexpensive
+low-quantity purchases. An APS-C sensor is no longer the default.
 
 | Selection requirement | Evidence needed |
 | --- | --- |
-| Image quality | Sensitivity, dynamic range, color, focus-detail visibility, and low-light behavior through the actual relay. |
-| Live view | Readout mode, latency, frame rate, power, and temperature behavior. |
-| Active Focus Point | Dense PDAF/dual-pixel or equivalent focus-confidence data accessible to ABBE at live-view rates. |
-| Optical fit | Relay reduction ratio, full film-frame coverage, centering/tilt, pupil compatibility, and calibration. |
-| Integration | Electrical interface, driver/ISP support, documentation, licensing, supplier access, and lifecycle. |
-| Commercial fit | Actual quotations, order quantities, availability, service supply, and system cost including any bridge electronics. |
+| Scene detail | Usable scene edges despite screen texture, relay loss, low light and stopped-down apertures. |
+| Live view | Documented reduced-resolution readout, usable rate/latency, exposure control and power. |
+| Focus processing | MCU-readable image/luma data for contrast metrics and peaking; no proprietary phase-data prerequisite. |
+| Optical fit | Full negative-area screen coverage, reduction ratio, centering/tilt, calibration and grain rejection. |
+| Interface | Exact camera modes, lane/rate, bridge-to-parallel mapping, raw/color conversion and DMA/buffer budget. |
+| Procurement | Actual part/module price, low-quantity supply, documentation access and known support components. |
 
-APS-C-class Sony or comparable sensors are an appropriate study category.
-Other sizes require a relay/system comparison. Resolution is chosen for
-the viewing task; excess pixel count and insufficient focus detail are
-both undesirable.
-
-**Sensor gate:** advertised autofocus is insufficient when data or
-timing are confined to a vendor-only stack. Verify phase coverage, low
-light and stopped-down behavior, lens/relay calibration, and licensing
-before selection.
+**Gate:** demonstrate calibrated film-plane agreement using this screen
+path. Advertised AF is not required and does not substitute for the test.
+Single-frame peaking/contrast is not signed defocus or guaranteed focus
+confirmation. No second focus sensor may be introduced to make it work.
 
 **Candidates:** [viewing sensors](ABBE_Component_Candidates.md#viewing-sensors).
 
 ### EVF hardware and optical quality
 
-The eye-level OLED EVF is integrated and serviceable.
+The eye-level OLED EVF is a rigid integrated, serviceable capsule.
+High-density panel, eyepiece and manual diopter remain central.
+
+**Interface gate:** the example Sony ECX339A is LVDS, not MIPI DSI.
+Investigate a standard DSI-to-LVDS bridge or a documented native-DSI
+Micro-OLED module; generic LVDS is not proof of Sony compatibility. H563
+does not provide native DSI; a graphics-capable single MCU such as U5A9
+is a more credible starting investigation. No FPGA or custom high-speed
+Sub-LVDS translation is budgeted. Exact mappings, clocks, panel rails and
+power sequence must be qualified before ordering. See the
+[MCU and bridge shortlist](ABBE_Component_Candidates.md#real-time-mcus).
 
 | Element | Design requirements |
 | --- | --- |
@@ -295,23 +346,28 @@ lenses; the photographer turns the lens.
 
 | Behavior | Requirement / status |
 | --- | --- |
-| Region selection | Automatic from scene and focus-confidence data; configurable behavior. Normal use must not require joystick focus-box placement. |
-| Feedback | Confidence-qualified indication of focused scene region; direction and positive confirmation where calibrated data supports them. |
+| Region selection | Automatic from scene contrast/edge data and calibrated confidence; configurable behavior. Normal use must not require joystick focus-box placement. |
+| Feedback | Show scene-edge peaking/relative sharpness; calibrated best-focus confirmation may follow a controlled sweep. No focus-direction promise from a single contrast frame. |
 | Peaking | Optional sharp-edge context, explicitly distinguishable from verified focus confidence. |
 | Activation | Persistent user setting or immediate button invocation, momentary/hold-to-assist by default. At least two independently assignable rear physical controls must be capable of invoking it at the eye. |
 | Common UX | Consistent function and feedback across formats; body placement may differ. No menu navigation during invocation. |
 | Failure states | Explicit low confidence/unavailable for low contrast, inadequate light, aperture/lens conditions, unsupported profiles, or uncertain calibration. |
 | Gaze guidance | Optional separate study with dedicated eye tracking, calibration, performance/privacy review, and automatic fallback. Eye presence only wakes/switches the EVF. |
 
-The feature remains a study pending sensor-data access and calibrated
-optical validation.
+The feature remains a study pending screen-grain rejection, calibrated
+film-plane correspondence and measured MCU performance. Contrast/peaking
+replaces the earlier mandatory dense PDAF/dual-pixel data gate. Clear UX
+must distinguish an edge highlight from verified best focus.
 
 ### Autofocus and DOF guidance
 
 - AF accuracy takes priority over extreme tracking speed; missed focus is
   expensive on a limited roll with shallow medium-format DOF.
-- Support subject-aware and subject-eye AF where practical, with honest
-  confidence indication.
+- Bench autofocus means a contrast loop plus a controllable lens or
+  temporary focus-sweep actuator. Passive adapters still provide manual
+  focus assistance, not automatic mechanical lens movement.
+- Subject-aware/subject-eye AF remain later research, not a B2/B3 promise.
+  They must fit the single-MCU budget or return for owner review.
 - Viewing-sensor gain supports low-light sensing independently of film ISO.
 - Numerical DOF guidance needs focal length, working aperture, focus
   distance or a validated equivalent, and an explicit format-appropriate
@@ -322,7 +378,13 @@ optical validation.
 
 ### Integrated rear display
 
-The screen is built into the camera back and serviced as an assembly.
+**Complete prototype assembly; excluded only from B2/B3 materials.**
+The rear screen is built into the camera back and serviced as an assembly.
+First investigation uses a standard SPI display controller so the MCU's
+DSI remains available to the EVF; a dedicated display controller is not
+a second camera application processor. Lower-resolution menus/status are
+a prototype study, not a frozen final panel. Prove readable UI and update
+latency; do not assume two simultaneous DSI displays on one host port.
 
 | Hardware | Required treatment |
 | --- | --- |
@@ -342,22 +404,27 @@ accessories. Rear-screen shooting status remains available at arm's length.
 
 ### Common viewing software
 
-| Owner / function | Responsibility |
+One MCU owns the authoritative camera state. Firmware functions are
+separated by priority, not by separate application/control chips.
+
+| Function | Responsibility / phase |
 | --- | --- |
-| Application processor | Shared camera-state model, image pipeline, UI scenes, overlays, AF/focus aids, metering/exposure display, film/roll status, settings, diagnostics, accessibility/localization, and storage. |
-| EVF presentation | Real-time framing and concise capture overlays. |
-| Rear presentation | Configuration, review, and richer status, using the same authoritative camera state. |
-| MCU synchronization | Time-critical capture/mirror/transport status, readiness, and faults. |
-| Calibration software | Versioned CMOS, relay, and display correction data; traceable service replacement. |
+| Safety and timing | Highest-priority timer/interlock paths for mirror/shutter, watchdog and actuator shutdown; complete-prototype transport uses the same authority. |
+| Image acquisition | DMA and bounded buffers; sensor/bridge configuration, luma or documented color conversion. B2 first. |
+| Focus / display | Contrast metrics, grain-aware peaking, automatic region selection and minimal overlays; CPU/memory budget measured together. |
+| EVF presentation | Correct format boundary, confidence/availability and capture status. Stale/frozen frames explicitly marked. |
+| Rear presentation | Complete-prototype configuration/status/review through bounded controller updates using the same state, not another processor. |
+| Calibration / persistence | Versioned screen/relay/sensor/display calibration, known-state records and traceable replacement. |
 
-Define startup, wake, live view, capture/mirror up, transport, fault, and
-shutdown states. Show a frozen image as frozen or unavailable; do not
-present it as live view. Retain state across recoverable faults when
-the power design permits.
+Define startup, wake, view, mirror-up/capture, fault and shutdown. Video
+must never starve time-critical sequencing or override an unsafe state.
+Control interrupt/DMA contention and verify worst-case load, not average
+frame rate.
 
-**Open targets:** resolution, refresh, end-to-end latency, color behavior,
-touch requirements, contact-sheet format, and display power. Budget and
-test them as a complete sensor-to-eye pipeline.
+**Open targets:** sensor mode, display resolution/refresh/latency, color,
+buffer size, RAM/CPU margin and power. Full-native high-refresh EVF output
+is not assumed possible on every MCU; the build plan records its memory
+and link-budget gates. Full prototype menus/state are included; richer contact-sheet processing still requires a measured implementation budget.
 
 ## 5. Exposure assistance
 
@@ -403,13 +470,14 @@ differ by format. Magnetic encoding remains a candidate technology.
 
 ### Ownership and faults
 
-| MCU — deterministic authority | Application processor — photographer interface |
+| Single-MCU function | Responsibility |
 | --- | --- |
-| Command and measure travel; sequence motion; monitor current/load and door state; disable unsafe actuation; preserve frame/roll/transport state; determine uncertainty. | Progress, frame/roll status, warnings, diagnostics, and recovery instructions. |
+| Deterministic transport control | Command/measure travel; monitor current/load and door state; disable unsafe actuation; preserve exposure/frame state and uncertainty. |
+| UI / diagnostics | Read the same authoritative state; show progress, warnings and recovery instructions. Never authorize motion independently of safety logic. |
 
 Before another exposure, resolve or report stall, overcurrent, unexpected
-load, implausible travel, open door, or position uncertainty. The
-application processor alone must not authorize an ambiguous advance.
+load, implausible travel, open door or position uncertainty. B2/B3 has no
+automatic transport; the complete prototype must include and validate it.
 
 **Qualification:** representative films and backing papers, beginning/
 middle/end roll radii, temperature, humidity, battery states, slips/
@@ -421,40 +489,53 @@ stalls, interrupted movement, and repeated loading/unloading.
 
 ## 7. Electronics and power
 
-### Processor ownership and module design
+### Single-MCU ownership and module design
 
-| Application / imaging processor | Separate low-power real-time MCU |
-| --- | --- |
-| CMOS pipeline, AF algorithms, EVF/rear UI, metadata, storage, communications. | Mirror, shutter, transport, motor/sensor sequencing, power-state control, and fault authority. |
+One real-time MCU runs all camera firmware, bare metal or lightweight RTOS.
+There is no application processor, separate control MCU, compute module,
+complex compute power-management IC or DDR subsystem.
 
-Use common modules with stable interfaces. Product-specific carriers are
-acceptable for packaging, connectors, motors, and sensors. An internal
-MCU core in the application SoC does not automatically satisfy separate
-power/fault survival requirements.
+- First investigation: STM32U5A9 graphics-capable variant, subject to exact
+  SKU/package and measured performance. H563 remains a lower-memory
+  alternative only with a demonstrated viable display/acquisition path.
+- Camera CSI-2 and display DSI are distinct. The candidates do not include
+  a native CSI-2 camera receiver; investigate standard camera-to-parallel
+  bridging. DSI capability is SKU-specific.
+- Small static SRAM/PSRAM may be needed for framebuffers; bounded capacity
+  is sized explicitly, never a gigabyte memory array.
+- Use common PCB/interface definitions; format-specific carriers remain
+  acceptable. Prototype boards are 2–4 layers only after package escape
+  and high-speed return-path/layout feasibility are checked.
+- Hardware timers/interlocks/current limits/watchdog are mandatory. Image
+  pipeline contention cannot compromise shutter timing or safe shutdown.
 
-**Candidates:** [application processors](ABBE_Component_Candidates.md#application-processors)
-and [real-time MCUs](ABBE_Component_Candidates.md#real-time-mcus).
+**Candidates:** [single MCUs](ABBE_Component_Candidates.md#real-time-mcus)
+and [standard bridges](ABBE_Component_Candidates.md#standard-interface-bridges).
 
 ### Compute and thermal sizing
 
-- Size sensor acquisition, ISP, AF/metering, overlays/UI, state/metadata,
-  and contact-sheet processing for responsive startup and live use.
-- Budget frame rate, sensor readout, memory bandwidth, display latency,
-  algorithm load, recording, storage endurance, power, and worst-case
-  operating temperature.
-- Final high-resolution digital image-file processing is outside the
-  intended workload; do not buy a processor tier for that job.
-- Lower expected compute/storage/heat is a design assumption to validate.
-  Continuous CMOS/EVF operation, charging, and motor transients remain
-  measured thermal and power loads.
+| Budget | B2/B3 rule |
+| --- | --- |
+| Acquisition | Documented reduced-resolution viewing mode; no full-resolution recording assumption. |
+| Processing | Contrast, peaking, minimal overlays and any required Bayer/color conversion must fit the measured MCU budget. |
+| Memory | Internal SRAM first; optional small static framebuffer memory. A native UXGA buffer may exceed on-chip SRAM. |
+| Display | Calculate actual pixel/blanking bandwidth, supported panel timings, refresh and scaling implementation. Bridges are not automatically scalers/ISPs. |
+| Timing | Instrument interrupt/DMA contention during mirror/shutter motion and fault injection. |
+| Heat / power | Measure continuous sensor/EVF load and actuator transients; lower compute is not zero heat. |
 
-**Candidates:** [persistent storage](ABBE_Component_Candidates.md#persistent-storage).
+Complete-prototype rear UI, metadata and connectivity are current compute
+loads and require a fresh combined RAM/CPU/DMA/pin budget. Contact-sheet
+extensions and advanced recognition need measured headroom or an explicit
+architecture decision. Simple rails and protection are retained even though the expensive
+compute-power subsystem is removed.
+
+**Candidates:** [memory and persistence](ABBE_Component_Candidates.md#persistent-storage).
 
 ### Power domains
 
 | Domain | Loads | Required behavior |
 | --- | --- | --- |
-| Logic / imaging | CMOS, processor, MCU, EVF/displays, memory/storage, controls, communications. | Clean regulated rails; stable during mechanical transients. |
+| Logic / imaging | One CMOS, one MCU, standard bridges, EVF and bounded memory, rear display and radio interfaces. | Clean regulated rails; stable during mechanical transients. |
 | Mechanical / actuator | Advance motor, mirror, shutter actuation, lens focus/aperture. | Handle peaks and stalls without collapsing logic rails. |
 | Battery / external | Removable pack, BMS, USB-C PD, charging, source selection, power path, electrical/thermal monitoring. | Protection retained under battery and external operation. |
 
@@ -462,6 +543,8 @@ A film-motor stall/overcurrent must leave the MCU alive to disable the
 load, preserve state, assess film-position uncertainty, and report a fault.
 
 ### USB-C and charging
+
+**Complete-prototype requirement.** B2/B3 uses protected bench power, but the complete camera must operate from the grip battery and provide charging.
 
 - Support in-camera USB-C PD charging and operation from suitable external
   power with safe source selection and protected power-path management.
@@ -703,7 +786,20 @@ and reliability. It is not a launch requirement.
 
 ## 11. Verification and decisions
 
-### Production and service evidence
+### Staged prototype evidence
+
+B2/B3 requires interface qualification, screen-derived focus agreement,
+EVF usability, mirror clearance/repeatability, shutter timing/light sealing
+and single-MCU fault safety. Retain test traces and revisions. The
+complete prototype additionally proves actual automatic film loading/
+spacing, light-tight handheld enclosure, unplugged battery operation,
+charging, rear controls/UI, wireless transfer and installed shutter
+performance. No evidence is implied by populated parts or cash allowances.
+
+### Deferred product and service evidence
+
+The following matrix preserves later camera acceptance needs; it is not a
+certification/production budget for the bench.
 
 | Assembly | Acceptance / calibration focus |
 | --- | --- |
@@ -725,12 +821,12 @@ intended volume is not production-ready.
 
 | Area | Still to establish |
 | --- | --- |
-| Sensor / pipeline | Actual supplier access, phase data, sensor/ISP/processor/display interface compatibility, relay prescription, and latency targets. |
+| Sensor / pipeline | Low-quantity access, screen-grain rejection, sensor/bridge/MCU/display mode compatibility, fixed relay and measured latency. |
 | EVF / rear UI | Panel, eyepiece, diopter range, overlays, touch, refresh/color, power, and accessibility targets. |
 | Mechanisms | Motor, transmission, sensing, gate/pressure plate, mirror actuation, shutter speed/sync/life, and recovery limits. |
 | Battery / charging | Pack geometry, cell/capacity/current, connector, runtime, charge rate, thermal limits, removed-pack charging, hold-up behavior. |
 | Mount / lenses | Register/throat, protocol details, contacts, native optics, and adapter compatibility. |
-| Manufacturing | Machining/finish drawings, tolerance limits, supplier quotations, fixtures, yield, and service supply. |
+| Manufacturing | In-house CNC/print feasibility, controlled drawings/datums, tolerance checks, actual material orders and reusable fixtures; later finish/service planning. |
 | Reliability / environment | Measurable life, operating range, sealing, vibration/drop/corrosion/UV requirements. |
 | Data / updates | Schemas, storage budgets/endurance, time synchronization, update/recovery strategy, and external-service contracts. |
 
