@@ -4,8 +4,8 @@
 
 **CONFIDENTIAL — PROPRIETARY CONCEPT DOCUMENT**
 
-Revision r04 — October 10, 2026. Active cost target: **complete, battery-powered
-ABBE 645 functional prototype**, built in an independent CNC workshop.
+Revision r09 — October 10, 2026. Active cost target: **complete, battery-powered
+ABBE 645 functional prototype**, with staged workshop investment.
 B2/B3 remains the preceding risk-reduction bench, not the final budget.
 
 Owner-directed scope expansion: restore enclosure, automatic transport,
@@ -14,12 +14,64 @@ to the prototype ledger. Keep the simplified single-MCU/single-screen-
 sensor architecture. No mass-production tooling, certification campaign,
 outsourced yield framework or application-compute platform is reintroduced.
 
-## 1. Fully functional 645 prototype — best-guess costs
+**Owner-directed investment staging — October 10, 2026:** solve electronics,
+viewing, exposure-preview and packaging risks with printed fixtures/body
+mock-ups and only necessary bench tools first. Defer CNC ownership; obtain
+quotes for selected precision parts from a machine shop when measurements
+require them. This supersedes any implication that buying the full CNC
+workshop is a prerequisite for starting bench development. The complete
+camera scope and CNC 6061-T6 structural baseline remain in force. The
+existing owner-machining totals below are a reference scenario; outsourced
+fabrication is Q until quoted and is not silently absorbed in raw stock.
 
-**Plan on $2,877 in installed parts/accessories, or approximately $4,206
-of prototype-build cash before tax, with owner implementation.**
-This is the complete camera prototype estimate requested after the
-B2/B3-only estimate—not a promise of a production-qualified camera.
+**Owner-directed mechanisms — October 10, 2026:** develop a custom shutter
+under [shutter.md](shutter.md) and primary mirror under [mirror.md](mirror.md).
+Owner refinement selects independent direct VCA shutter drive and prefers
+VCA primary-mirror drive for vibration control, superseding exposure
+springs, release sears and separate cocking/return motors. Retain a complete
+2 fps short-exposure cycle and ground-up development instead of donor purchasing.
+F15–F17 are now Q: the earlier mirror $60, donor $450 and supplemental
+shutter-actuation $60 estimates do not price these new complete assemblies.
+
+Owner refinement October 11, 2026: the 645 shutter endpoint is now
+1/4000 s, with 1/125 s normal sync, matching the Contax 645 benchmark.
+The former 1/2000 s and 1/30–1/60 sync remain development checkpoints,
+not accepted lower product objectives. The revised 6 ms traverse hypothesis
+requires fresh actuator/energy sizing; no unchanged package or cost is
+assumed, and F16/F17 remain Q. Qualify blade
+thickness for opacity/service life and timing rather than minimum depth.
+Include measured low-power closing/retention and lens-removal protection
+under [shutter.md](shutter.md); 3% battery reserve is provisional. F16/F17
+retain Q. Any incremental mount-release interlock (F28), pack gauging
+(F35) or power-fail/hold-up hardware (F39) is also Q pending implementation;
+the existing row allowances do not establish its cost or qualification.
+Any independent legacy-lens release protection in the adapter (F29) also
+requires design and incremental Q; a generic passive adapter cannot be
+assumed to satisfy the complete removal interlock.
+
+F17 now includes two VCAs, current drivers, feedback and an isolated
+closing-energy store/hardware override; F15 includes the preferred mirror
+VCA/current/angle-feedback study. No released footprint or price exists.
+The shutter is a plausible major custom-engineering expense, but no
+installed-cost ranking is established while F15–F17 are Q. EVF prices/
+interface compatibility and real-film transport still need qualification.
+The viewing path is screen/relay/CMOS/OLED, not a pentaprism.
+F17 owns shutter-specific emergency storage/override; F39 owns common
+rail/fault supervision. Do not count a shared implementation twice.
+
+Owner-corrected shutter endurance target is 100,000–150,000 cycles under
+[shutter.md](shutter.md#endurance-target-and-qualification).
+No professional life guarantee or paid endurance campaign is priced here.
+
+## 1. Fully functional 645 prototype — partial costs and open mechanisms
+
+**The currently estimated portion is $2,307 in installed parts/accessories,
+or $3,494 in associated build cash before tax, excluding F15–F17.**
+Add the custom mirror/shutter assemblies, their replacement reserve and
+additional mechanism-development trials at actual itemized/quoted costs.
+The complete-camera total is Q, not $2,307 or $3,494. This retains the
+complete scope while retiring the superseded $2,877/$4,206 donor-based
+reference. It is not a production-qualified camera estimate.
 
 The prototype runs from its removable grip battery, loads/advances/exposes
 real 120 film, provides integrated EVF/focus assistance and rear controls/
@@ -33,7 +85,7 @@ figures are E**, in USD for one prototype, not volume-production prices.
 
 ### Complete prototype parts table
 
-The **F ledger stands alone**: do not add the $1,010 B2/B3 parts total.
+The **F ledger stands alone**: do not add the B2/B3 bench subtotal.
 It already includes the viewing/MCU/EVF/mirror parts once, plus the
 complete-body hardware. A set's cost covers the entire stated set.
 Named parts remain candidates pending pin/interface/power qualification.
@@ -56,11 +108,11 @@ Named parts remain candidates pending pin/interface/power qualification.
 | F12 | Matte focusing screen/holder-specific parts | 1 | **$40** | $20–$70 |
 | F13 | Fixed reduction relay lens/elements | 1 | **$75** | $40–$140 |
 | F14 | Primary reflex mirror and mount-specific parts | 1 | **$60** | $35–$100 |
-| F15 | Mirror actuator, stops, damping and position sensing | 1 set | **$60** | $35–$100 |
-| F16 | Full-645 shutter mechanism; serviced donor first investigation | 1 | **$450** | $250–$900 |
-| F17 | Shutter actuation, drivers and timing feedback not included in F16 | 1 set | **$60** | $30–$120 |
+| F15 | Preferred mirror VCA, current driver, angle feedback, optional transmission, braking/clamps, stops and retention; mirror.md | 1 set | **Q** | Q |
+| F16 | Custom full-645 shutter frame, guided blade packs/linkages, bearings, terminal stops/catches and seals; shutter.md | 1 | **Q** | Q |
+| F17 | Two shutter VCAs, current drivers, timing/position feedback, isolated emergency closing-energy store/override and harness not included in F16 | 1 set | **Q** | Q |
 | F18 | Gate, pressure plate, rails and film-contact treatments | 1 set | **$80** | $45–$140 |
-| F19 | Isolated flash-sync hardware / shoe or sync connector | 1 set | **$20** | $10–$35 |
+| F19 | Baseline isolated flash-sync hardware / shoe or sync connector; optional leaf-mode additions require recost | 1 set | **$20** | $10–$35 |
 
 #### Automatic film transport and finished body
 
@@ -69,7 +121,7 @@ Named parts remain candidates pending pin/interface/power qualification.
 | F20 | Precision wind motor and gearbox; Maxon/Faulhaber class | 1 | **$250** | $160–$400 |
 | F21 | Wind driver, current sensing and protection | 1 set | **$20** | $12–$35 |
 | F22 | Travel-roller encoder, magnet and support | 1 set | **$25** | $15–$45 |
-| F23 | Rollers, spool seats, gearing/coupling and tension hardware | 1 set | **$85** | $45–$150 |
+| F23 | Rollers, standard 120 spool seats, one supplied empty take-up spool, gearing/coupling and tension hardware | 1 set | **$85** | $45–$150 |
 | F24 | Door/load/roll-end sensors and supporting switches | 1 set | **$20** | $10–$35 |
 | F25 | Raw 6061-T6 for primary chassis, integral grip and carriers | 1 stock batch | **$150** | $90–$250 |
 | F26 | Film-back, cover, grip-skin and RF-window materials | 1 set | **$60** | $30–$110 |
@@ -96,7 +148,9 @@ Named parts remain candidates pending pin/interface/power qualification.
 | F42 | Bare 2–4-layer camera/control/power prototype PCBs | 1 first order | **$80** | $45–$150 |
 | F43 | Remaining camera harnesses, FFCs, strain relief and ESD | 1 set | **$50** | $25–$90 |
 | F44 | USB-C PD wall supply and cable | 1 set | **$30** | $20–$50 |
-| **F01–F44** | **Complete prototype parts/accessory subtotal** | **One camera** | **$2,877** | **$1,615–$5,155** |
+| **F01–F44 excluding F15–F17** | **Estimated portion; incomplete camera cost** | **One camera** | **$2,307** | **$1,300–$4,035** |
+| **F15–F17** | **Custom mirror/shutter installed assemblies** | **One set** | **Q** | **Q** |
+| **F01–F44** | **Complete prototype total** | **One camera** | **$2,307 + F15–F17 Q** | **Incomplete** |
 
 ### Where the parts money goes
 
@@ -104,7 +158,7 @@ Named parts remain candidates pending pin/interface/power qualification.
 | --- | ---: |
 | Compute | $80 |
 | Viewing | $562 |
-| Exposure | $730 |
+| Exposure, excluding custom mechanisms F15–F17 | $160 |
 | Transport | $400 |
 | Body | $540 |
 | Display/controls | $205 |
@@ -112,30 +166,34 @@ Named parts remain candidates pending pin/interface/power qualification.
 | Connectivity | $35 |
 | Integration | $130 |
 | Accessories | $30 |
-| **Total** | **$2,877** |
+| **Estimated portion excluding F15–F17** | **$2,307** |
+| **Custom mirror/shutter F15–F17** | **Q** |
 
-**Largest individual estimates:** shutter mechanism $450; wind motor/
-gearbox $250; aluminum stock $150; sensor $140; Micro-OLED $140.
-These are not supplier quotes. Actual shutter sourcing, sensor/panel
-access, optical performance and high-speed PCB feasibility can move the
-total substantially; the planning range is not a cap.
+**Largest remaining estimates:** wind motor/gearbox $250; aluminum stock
+$150; sensor $140; Micro-OLED $140. Custom mirror/shutter costs are open,
+not zero. Sensor/panel access, optical performance, mechanism fabrication
+and high-speed PCB feasibility can move costs substantially; the partial
+planning range is not a cap.
 
-### Camera cash versus workshop investment
+### Camera cash versus workshop investment — full owner-machining reference
 
 | Cash category | Lean E | Best guess | Higher E |
 | --- | ---: | ---: | ---: |
-| Complete parts/accessories, F01–F44 | $1,615 | **$2,877** | $5,155 |
-| Replacement-component reserve, 25%, rounded | $404 | $719 | $1,289 |
+| Estimated parts/accessories excluding F15–F17 | $1,300 | **$2,307** | $4,035 |
+| Replacement reserve on the estimated portion, 25%, rounded | $325 | $577 | $1,009 |
 | Extra prototype PCB fabrication orders | $100 | $200 | $400 |
 | Extra CNC/print trial material, not installed parts | $75 | $150 | $300 |
 | Film, processing and exposure/focus test consumables | $60 | $120 | $250 |
 | Component/accessory shipping | $80 | $140 | $250 |
-| **Complete prototype cash, owner implementation, before tax** | **$2,334** | **$4,206** | **$7,644** |
+| **Cash base excluding F15–F17 and additional mechanism development** | **$1,940** | **$3,494** | **$6,244** |
+| Custom mechanisms, their 25% reserve and additional development trials | Q | Q | Q |
+| **Complete prototype cash, owner implementation, before tax** | **Q** | **$3,494 + open costs above** | **Q** |
 | One-time workshop equipment | $7,869 | $8,619 | $9,729 |
 | Workshop delivery/setup allowance | $250 | $400 | $700 |
 | First-year Fusion license, separately recurring | $680 | $680 | $680 |
 | **Workshop initialization plus first-year CAD** | **$8,799** | **$9,699** | **$11,109** |
-| **Complete prototype + new workshop, before tax** | **$11,133** | **$13,905** | **$18,753** |
+| **Cash base + new workshop, excluding open mechanisms/development** | **$10,739** | **$13,193** | **$17,353** |
+| **Complete prototype + new workshop, before tax** | **Q** | **$13,193 + open costs above** | **Q** |
 
 The reserve covers replacement camera components; extra fabrication rows
 cover bare PCB respins and noninstalled trial stock, not a second charge
@@ -152,7 +210,10 @@ not a native-lens development program.
 owner performs CAD/CAM, fabrication, assembly and firmware with agent
 assistance. That is zero external labor cash, not zero work or a guarantee
 that an agent can replace optical/mechanical/electrical specialists.
-Optional paid help is explicitly priced in the next section.
+The current staged route can purchase precision machining before the CNC
+is owned; that route needs a separate actual fabrication quote. Optional
+paid engineering is explicitly priced in the next section and does not
+include machine-shop fabrication.
 
 ### Paid engineering — separate, optional outlay
 
@@ -168,38 +229,62 @@ entire camera**.
 | Firmware concurrency, fault handling and integration review | 20 hours | $125/hour | $2,500 |
 | **Optional targeted paid engineering** | **80 hours** | | **$10,000** |
 
-Owner-led prototype: **$4,206** cash before tax, excluding workshop.
-With the complete optional review package: **$14,206**, excluding workshop,
-or **$23,905** including a new workshop and first-year CAD. Buy only help
+Owner-machining reference: **$3,494 cash base plus Q for custom mechanisms,
+their reserve and additional development**, before tax and excluding workshop.
+With the complete optional review package: **$13,494 plus open costs**,
+excluding workshop, or **$23,193 plus open costs** including a new
+workshop and first-year CAD. Buy only help
 actually needed. Full outsourced CAD/firmware/assembly is **Q**, not
 silently included in these 80 review hours. Commercial firmware/license
 fees, if a supplier requires them, need a separate actual quote.
 
 ### Complete assembly specifications and acceptance
 
+Latest owner refinement selects portrait 645, 41.5 mm wide × 56 mm high,
+with left-to-right feed, superseding landscape. The 15–16-frame burst
+below is the qualification target at 41.5 mm plus spacing per advance;
+actual start/path/end allowance and count remain unqualified. The 26 × 69.56 mm roll-cavity,
+33 mm grip and 23 mm clearance measurements are owner comparison inputs,
+not quoted/qualified parts. End-hardware and protected-pack fit still
+require itemized assembly work within the existing ledger rows.
+
 | Assembly / ledger | Prototype specification | Definition of functional |
 | --- | --- | --- |
-| Enclosure / mount, F25–F31 | CNC 6061-T6 primary structure with integral grip/tripod load path; full light-tight film back, hinges/latches, grip skin, RF-transparent panel and wear-resistant mount/lock. One passive adapter. | Assembly is handheld and self-contained; lens/mirror/shutter/gate datums remain repeatable; mount and strap/tripod loads tested; light leaks checked on real film. No weatherproof or drop rating claimed yet. |
-| Automatic 120 transport, F20–F24 | One geared precision brushed motor, DRV8876-class driver, travel-roller magnetic encoder and current/load monitoring; supply/take-up seats, tension hardware, door/roll-end sensing. | Guided load/start, calibrated 645 frame spacing/count, one advance per exposure, end-of-roll wind; no rewind. Test start/middle/end roll, slip, jam and power interruption. Spool rotation alone is insufficient. |
+| Enclosure / mount, F25–F31 | CNC 6061-T6 primary structure with integral grip/tripod load path; integrated light-tight film compartment and loading door, hinges/latches, grip skin, RF-transparent panel and wear-resistant interchangeable-lens mount/lock. No detachable film-back module. GA645i is the visual shape reference, not a proved reflex-camera envelope. One passive adapter. | Assembly is handheld and self-contained; lens/mirror/shutter/gate datums remain repeatable; mount and strap/tripod loads tested; light leaks checked on real film. No weatherproof or drop rating claimed yet. |
+| Automatic 120 transport, F20–F24 | One geared precision brushed motor, first placement study below the right take-up spool; DRV8876-class driver, travel-roller magnetic encoder and current/load monitoring; standard 120 rotating spool seats, keyed take-up coupling, retractable loading seats/manual latches, one supplied empty spool, passive supply tension, door/roll-end sensing. | Guided load/start, calibrated 645 frame spacing/count, one advance per exposure and final winding onto the take-up spool. After unloading, move the empty left supply spool to the right take-up position and load a fresh roll on the left. Test start/middle/end roll, spool exchange, slip, jam and power interruption. Spool rotation alone is insufficient. |
 | Rear display / controls, F32–F34 | Integrated 3.5-inch SPI-controller display for menus, roll/frame/battery status and modest review; two-stage release, physical M/Av/Tv/P selection, two wheels, AE/AF/DOF/assist controls and at least two assignable focus-assist rear buttons. | Readable status and settings while EVF operates; bounded SPI updates do not affect capture timing. Manual-lens assistance is automatic-region/peaking, not joystick placement. Touch is optional; no rear high-rate live-video requirement. |
 | Grip battery, F35–F36 | Removable keyed protected 2S Li-ion pack, initially 18650-class with BMS/temperature sensing, retained contacts and nonstructural latch/door. | Camera shoots and winds unplugged; pack fits grip and supports measured actuator peaks; cutoff/temperature/battery removal safely preserve film state. No hot-swap promise or frozen runtime until measured. |
 | Charging / power, F37–F39, F44 | TPS25751 + BQ25798 reference pairing or qualified STUSB4500 alternative; protected USB-C input, separate clean viewing/logic rails and actuator power; included PD wall supply/cable. | In-camera charging, safe current/temperature settings, source insertion/removal and operation/charging load sharing verified. A full custom compute PMIC is still excluded; necessary battery charger/protection ICs are not optional. |
 | Wireless, F40–F41 | CC3301MOD-class Wi-Fi/BLE radio peripheral over documented MCU host interfaces; appropriate antenna, RF window and bounded RTOS driver/stack. | At least one actual metadata/profile export or transfer and BLE pairing/status function; capture works offline. Radio firmware is not a second camera-control/application processor. Validate memory, pins, antenna placement and coexistence with viewing. |
-| Shutter / flash, F16–F19 | Full-645-aperture focal-plane mechanism; initial performance targets 30 s–1/1000 s plus Bulb and 1/60 s flash sync. Serviced donor medium-format mechanism first; new/custom module only with a real quote/design. | Clear aperture covers the negative; actual installed timing/uniformity, light tightness and flash coverage measured. A slow B3 proof shutter does not satisfy the full-camera target. Factory rating of a donor does not transfer automatically after integration. |
-| Firmware / persistence, F01–F07 | Single real-time MCU; view/contrast/overlays, calibrated metering, camera state, transport, safety, screen UI, charging/status, update/recovery, timestamp and roll/frame records. Small static RAM and SPI persistence only. | Actual developed and tested functions, not just fitted ICs. M and stopped-down Av work with the chosen passive lens; Tv/P require a qualified aperture-controlled lens/adapter. Numeric DOF, motor autofocus and lens metadata are shown only when actual lens data/actuation support them. |
+| Mirror / shutter / flash, F14–F19 | Ground-up custom 645 shutter and primary mirror under [shutter.md](shutter.md) / [mirror.md](mirror.md); independent shutter VCAs, side rotary mirror VCA versus central-floor VCA/linkage, current/position feedback, active braking and covered electronic return. Studies: 30 s–1/4000 s, Bulb, 1/125 normal sync; complete 2 fps. | Full aperture, field timing/uniformity, safe reset/shutdown/removal coverage, isolated-store power-loss closure, optical registration and vibration/settling. Verify real-film 15–16-frame bursts at 500 ms intervals. F15–F17 remain Q; slow B3 and proposed cycle counts establish no product rating. |
+| Firmware / persistence, F01–F07 | Single real-time MCU; view/contrast/overlays, calibrated metering and long-exposure brightness preview, camera state, transport, safety, screen UI, charging/status, update/recovery, timestamp and roll/frame records. Small static RAM and SPI persistence only. | Actual developed and tested functions, not just fitted ICs. Verify brightness projection under steady light against calibrated metering/real film and measure combined MCU load. M and stopped-down Av work with the chosen passive lens; Tv/P require a qualified aperture-controlled lens/adapter. Numeric DOF, motor autofocus and lens metadata are shown only when actual lens data/actuation support them. |
 
-**Commercial shutter rating:** the performance targets above are included
-in the engineering scope, but a new commercially supplied/rated 645
-shutter has **not been sourced or quoted**. F16's $450 best guess is an
-unverified serviced-donor procurement allowance, not a catalog price for
-a new production shutter. Do not claim a supplier life/warranty rating
-or an ABBE professional lifetime without evidence. If a newly supplied
-rated mechanism is mandatory rather than a functional donor prototype,
-replace F16 with that quotation; custom development may exceed the range.
+**Custom mechanism basis:** owner direction replaces complete-shutter
+procurement with our own design. Using the floor space does not eliminate
+actuator, transmission, mounting, feedback or closing-energy costs. Film
+motor, mirror drive, shutter drivers and emergency store require separate
+occupied regions alongside tripod structure and service access. F15–F17 require itemized material,
+drive/latch sizing and fabrication costs; retired estimates are not
+reused as new assembly prices. Additional mechanism fixtures, coupons,
+specialist processes and rejected trial parts are separate development
+costs. A professional lifetime or 2 fps/speed/sync claim requires measured
+evidence; the optional review package does not fund an entire custom
+mechanism program by implication.
 
 The [Pentax 645NII factory specification](https://www.ricoh-imaging.co.jp/english/products/filmcamera/medium/645n2/spec.html)
-is a historical example of 645-format 1/1000 s and 1/60 s sync, not proof
-that its mechanism is compatible with ABBE or available for $450.
+is a historical reference for the earlier 645-format 1/1000 s and 1/60 s
+targets. The [Contax 645 instruction manual](https://phsc.ca/repair/Contax/contax_camera_645.pdf),
+p. 93, supplies the same-frame 1/4000 s and 1/125 s benchmark now requested
+for 645. Neither establishes an ABBE procurement route or qualification.
+
+Owner clarification: 645 focal-plane sync has a 1/125 s target; qualify
+1/30 and 1/60 s as development checkpoints first. Add optional native leaf-shutter interoperability
+to the body/mount design for higher qualified sync under
+[shutter.md](shutter.md#optional-leaf-shutter-lens-mode). Physical lens
+shutter development remains separate; cost implemented body controls,
+additional contacts/drivers and timing tests explicitly rather than
+assuming the F19 allowance covers them. Leaf-mode cycle timing needs its
+own qualification.
 
 ### Candidate routes for the added assemblies
 
@@ -211,7 +296,8 @@ that its mechanism is compatible with ABBE or available for $450.
 | Grip pack | Vendor-built protected 2S 18650-class pack | Protected 2S 18500-class pack if grip clearance requires shorter cells | F35 includes cells, protection/BMS and pack enclosure; do not add a second BMS row. No loose-cell user compartment or unqualified homemade pack. |
 | Charger | TPS25751 + BQ25798 | STUSB4500 + BQ25798 after separate integration proof | Count charger support once; protect cells regardless of USB-C power state. |
 | Wireless | TI CC3301MOD | Murata Type 1YN only after suitable RTOS/MCU driver proof | No Linux application-processor assumption; firmware download, stack RAM and bus contention require measurement. |
-| Shutter | Serviced, documented 645 donor mechanism | Newly sourced compatible 645 module, or explicit custom-development quote | No 35 mm mechanism or lens-only shutter substituted. F16 is a source-dependent allowance, not a selected commercial part. |
+| Shutter | Two VCA-driven guided blade packs, four blades per curtain as first study | Separately qualified rolled flexible curtain geometry with VCA drive | Follow shutter.md; F16/F17 are Q. Feedback, active braking, covered return and isolated closing energy are required. |
+| Mirror | Side rotary VCA at a fixed primary-mirror pivot | Central-floor VCA/linkage comparison; optional damping | Follow mirror.md; F15 is Q. Map clearance/inertia and tripod/driver/service keep-outs, then qualify registration and the complete 2 fps cycle. |
 
 Sources: [Newhaven SPI display](https://newhavendisplay.com/3-5-inch-ips-eve-resistive-tft-lcd-module/),
 [Newhaven VGA DSI panel](https://newhavendisplay.com/3-5-inch-ips-tft-mipi-interface-without-touchscreen/),
@@ -249,42 +335,50 @@ These source facts inform candidates; all assembly cost predictions remain E.
 
 ## 2. B2/B3 bench reference — not the full camera cost
 
-The previous bench ledger is retained for staged risk reduction.
-Its $1,010 parts / $1,222 cash estimate must **not** be presented as the
-cost of the complete prototype or added wholesale to the F ledger.
+The bench ledger is retained for staged risk reduction. VCA refinement
+retires B14–B16's $40/$90/$25 mechanism allowances and the earlier
+$1,010 parts / $1,222 cash total as current VCA-bench pricing.
+The remaining estimated portion is $855 parts / $1,043 cash plus
+Q for B14–B16, their reserve and added trials. Do **not** present this
+partial bench base as a complete prototype or add it wholesale to F.
 If purchased bench parts are reusable, credit their actual reuse; spent
 or incompatible boards/fixtures belong in trial expenditure.
 
-### Bench budget at a glance
+### Bench budget at a glance — full-workshop reference scenario
 
-All amounts are USD. **P** = observed public price; **E** = unverified planning allowance; **Q** = quote/design required. Camera prices below are **E**, not supplier quotations or evidence that an end-to-end combination works.
+All amounts are USD. **P** = observed public price; **E** = unverified planning allowance; **Q** = quote/design required. Bases exclude B14–B16 and their reserve/development; they are not complete budgets.
 
 | Cash category | Lean allowance | Best guess | Higher allowance |
 | --- | ---: | ---: | ---: |
-| Direct B2/B3 camera materials, B01–B23 | $540 | **$1,010** | $1,845 |
-| Material experiment/replacement reserve, 15%, rounded | $81 | $152 | $277 |
+| B2/B3 materials excluding B14–B16 | $463 | **$855** | $1,540 |
+| Reserve on estimated portion, 15%, rounded | $69 | $128 | $231 |
 | Component-order shipping allowance, E | $30 | $60 | $120 |
-| **Provisional bench-build cash, before tax** | **$651** | **$1,222** | **$2,242** |
+| **Partial bench cash base, before tax** | **$562** | **$1,043** | **$1,891** |
+| VCA mirror/shutter bench B14–B16, reserve and trials | Q | Q | Q |
 | One-time workshop equipment, W01–W11 | $7,869 | **$8,619** | $9,729 |
 | Initial workshop delivery/setup allowance, E | $250 | $400 | $700 |
 | Autodesk Fusion, first year, P; recurring, not equipment | $680 | $680 | $680 |
 | **Workshop initialization plus first-year CAD, before tax** | **$8,799** | **$9,699** | **$11,109** |
-| **Combined first cycle if starting with no workshop** | **$9,450** | **$10,921** | **$13,351** |
+| **Partial base with full workshop; add open B14–B16 costs** | **$9,361 + Q** | **$10,742 + Q** | **$13,000 + Q** |
 
 The specified Nomad 4 and assembled Prusa together account for **$6,699** of workshop equipment. If usable tools are already owned, their incremental cash cost is zero: subtract them individually, not from the camera BOM.
 
-These are funding scenarios, **not a validated range or spending cap**. Sensor/panel access, compatible bridges, and the DIY shutter are unresolved. Replace their allowances with actual order prices before purchasing. Do not represent $1,010 as the cost of a finished ABBE 645.
+This combined scenario equips the full workshop. It is **not the required
+entry purchase** for B2: use the [staged equipment policy](#staged-equipment-policy)
+below and quote any outsourced precision work separately. B3 may require
+metal mechanism/reference parts even while CNC ownership is deferred.
+
+These are incomplete funding bases, **not a validated range or spending cap**. Sensor/panel access, compatible bridges and the VCA mechanisms remain unresolved. Replace allowances with actual prices; no bench figure is the cost of a finished ABBE 645.
 
 ### Prototype parts costs — best guess
 
-**Best current estimate: $1,010 in parts for one B2/B3 bench prototype.**
-Use **$1,222 before tax** as the first-build cash allowance after the
-separate reserve and shipping below. Workshop tools and Fusion are not
-included in either number.
+**Estimated portion: $855 in parts excluding B14–B16.** The associated
+cash base is **$1,043 before tax**, plus Q for the VCA mirror/shutter bench,
+their 15% reserve and extra development. Workshop tools/Fusion are separate.
 
 This table makes the existing working estimates explicit; it does not
-introduce fresh supplier quotes or change the architecture. Every price
-is **E, an unverified best guess**, in USD at prototype quantities.
+introduce fresh supplier quotes. VCA mechanism rows are **Q**; other prices
+remain **E, unverified best guesses**, in USD at prototype quantities.
 A set's price covers the whole set, not each fastener or component.
 Named parts are investigation candidates, not a verified compatible BOM.
 
@@ -303,9 +397,9 @@ Named parts are investigation candidates, not a verified compatible BOM.
 | B11 | Matte focusing screen | 1 | **$30** | $15–$60 |
 | B12 | Fixed reduction relay lens/elements | 1 | **$50** | $25–$100 |
 | B13 | Primary reflex mirror and mount | 1 | **$50** | $30–$90 |
-| B14 | Mirror actuator, primary-mirror stops and position sensors | 1 set | **$40** | $20–$75 |
-| B15 | Workshop-built 645 shutter mechanism materials | 1 set | **$90** | $45–$180 |
-| B16 | Shutter actuator, driver and timing sensors | 1 set | **$25** | $12–$50 |
+| B14 | Preferred mirror VCA/driver, angle feedback, primary-mirror stops and retention | 1 set | **Q** | Q |
+| B15 | Workshop-built 645 guided blade-pack shutter mechanism materials | 1 set | **Q** | Q |
+| B16 | Two shutter VCAs/current drivers, position/timing feedback, isolated closing store and safety override | 1 set | **Q** | Q |
 | B17 | Film-plane/gate reference and light traps | 1 set | **$40** | $20–$80 |
 | B18 | Raw 6061-T6 aluminum for bench supports/carriers | 1 stock batch | **$45** | $25–$80 |
 | B19 | Common bearings, shafts, springs and fasteners | 1 set | **$45** | $25–$75 |
@@ -313,18 +407,20 @@ Named parts are investigation candidates, not a verified compatible BOM.
 | B21 | Buttons, connectors and harnesses; at least two focus-assist buttons | 1 set | **$35** | $20–$60 |
 | B22 | Low-voltage input protection | 1 set | **$20** | $10–$35 |
 | B23 | Temporary manual-lens focus-sweep actuator/fixture | 1 | **$35** | $20–$60 |
-| **B01–B23** | **Prototype parts subtotal** | **One bench** | **$1,010** | **$540–$1,845** |
+| **B01–B23 excluding B14–B16** | **Estimated portion; incomplete bench** | **One bench** | **$855** | **$463–$1,540** |
+| **B14–B16** | **VCA mirror/shutter bench mechanisms/control** | **One set** | **Q** | **Q** |
 
 | First-build cash calculation | Best guess E |
 | --- | ---: |
-| Parts subtotal above | $1,010 |
-| Experiment/replacement reserve — 15%, rounded | $152 |
+| Estimated parts excluding B14–B16 | $855 |
+| Reserve on estimated portion — 15%, rounded | $128 |
 | Component shipping | $60 |
-| **Prototype cash allowance, before tax** | **$1,222** |
+| **Partial bench cash base, before tax** | **$1,043** |
+| B14–B16, their reserve and extra trials | Q |
 
 **What could move this estimate:** the $140 sensor, $140 Micro-OLED,
-$50 fixed relay, $50 eyepiece/diopter/capsule and $90 DIY shutter
-allowances have no supplier quotes or validated assembly designs.
+$50 fixed relay and $50 eyepiece/diopter/capsule allowances have no supplier
+quotes or validated assembly designs. VCA mechanism/control costs are Q.
 They are the main procurement/design uncertainties, not guaranteed prices.
 The range is not a spending cap; documentation restrictions, order
 minimums, incompatible bridges or repeated PCB/optical trials can exceed it.
@@ -381,6 +477,7 @@ Sources: [ST H563 family](https://www.st.com/en/microcontrollers-microprocessors
 ### Bounded compute and PCB design
 
 - Start with a documented reduced-resolution luma stream, contrast metrics, peaking, automatic region selection, and minimal overlays. No operating-system image stack or subject-recognition model is assumed.
+- Owner clarification, October 10, 2026: long-exposure preview means estimated **brightness under steady illumination**, using short metering samples, selected duration and calibrated exposure/profile mapping. Reuse the viewing pipeline with bounded scaling/lookup and optional metering-statistic smoothing; no motion simulation, full-color temporal accumulator or exposure-length sequence storage. Include firmware/calibration work and measure the incremental combined load; this feature alone does not justify a separate processor, DDR or an invented hardware-cost uplift. See [shared preview requirements](ABBE_Shared_Architecture.md#long-exposure-brightness-preview). Existing BOM allowances remain provisional, not proof of fit or zero implementation effort.
 - At 640 × 480, an 8-bit luma frame is 307,200 bytes; RGB565 is 614,400 bytes. Budget DMA buffers, firmware, stack, graphics, and control tasks separately.
 - A native 1600 × 1200 RGB565 framebuffer is 3,840,000 bytes; double buffering is 7,680,000 bytes. U5A9's 2.5 MB SRAM cannot hold even one such full buffer. If needed, qualify **4–8 MB static SRAM/PSRAM**, not DDR. B06 is conditional; it may be omitted only with a demonstrated buffer/scanout alternative.
 - U5A9's specified two-lane DSI link is 500 Mbit/s per lane. UXGA RGB565 at 30 Hz already uses 921.6 Mbit/s of active pixels before overhead; full-native 60 Hz does not fit that link. Prove an accepted resolution/refresh/format rather than promising it.
@@ -417,8 +514,14 @@ B23 is a temporary focus-sweep fixture/actuator for a manual lens. It allows con
 | B2a — interface bring-up | One sensor → one MCU → one EVF; test patterns, camera acquisition and overlays. | Exact SKUs, pin map, mode tables, supply sequence, PCB revision, measured bandwidth, RAM and CPU load. Do this before machining the complete optical fixture. |
 | B2b — screen-reading view | Single mirror/screen/relay gives correctly bounded 645 framing. | Field coverage, corners, relay distortion, screen illumination, actual latency, low-light image, manual diopter and eye relief. |
 | B2c — focus assistance | Scene-edge peaking and automatic active-region selection; controlled lens sweep tests contrast-loop behavior. | Film-plane agreement, screen-grain rejection, false positives, confidence/unavailable indications, and repeated best-focus measurements. Two assignable physical buttons invoke assistance; no joystick placement required. |
+| B2d — exposure-brightness preview study | Calibrated short-sample projection to selected film exposure duration, including the 3 s example; investigate integration duration, sample cadence and bounded metering smoothing. | Follow the [architecture equations and sampling study](ABBE_Shared_Architecture.md#first-order-projection-equations): exposure error, low-light/flicker behavior, measurement age, response/jitter, valid/unavailable indications and combined MCU/viewing load. Select a policy only against defined acceptance bounds; no nominal sample rate is qualified yet. Retain real-film comparison when exposure hardware is available. |
 | B3a — mirror/shutter sequence | Mirror clears exposure path; shutter opens/closes at defined conservative times; view returns safely. | Position and timing traces, clear aperture, collision-free motion, repeatable mirror/screen alignment, light-leak tests. |
 | B3b — integrated bench | Viewing tasks cannot corrupt shutter timing or safety; film-plane target or manually loaded film demonstrates exposure. | Worst-case DMA/interrupt loading, jam/current-limit/reset tests, timing variation, protected film state, and restart behavior. |
+
+These conservative B3 stages feed the custom [shutter](shutter.md) and
+[mirror](mirror.md) programs. Their S0–S5/M0–M5 gates then qualify
+VCA drive, feedback/active braking, emergency closing energy, full shutter targets and the complete
+2 fps camera. The B15/B16/B14 allowances do not price that entire program.
 
 Contrast/peaking is the new baseline, replacing the previous dense phase-data prerequisite. It does **not** establish signed focus direction, calibrated subject distance, subject-eye AF, or numerical DOF from an arbitrary manual lens. Focus-distance/DOF claims require lens/aperture data and calibration. An autofocus loop additionally requires controllable lens motion. Gaze guidance, subject recognition and advanced DOF remain outside B2/B3.
 
@@ -452,7 +555,11 @@ Record for each selected item: exact SKU/revision, seller/date, actual order qua
 
 ### Agile workshop loop
 
-Requirements/test → simple CAD fixture → printed fit check → CAM simulation → CNC 6061 part → inspect → assemble → instrument → update one datum/interface at a time.
+Requirements/test → simple CAD fixture → print/assemble → measure → revise.
+When printed fixtures cannot meet the required accuracy, stability or load,
+release a controlled precision-part design → obtain shop quote/manufacturing
+review → validate shop-specific CAM/setup → machine → inspect → integrate.
+Owner-operated CNC can replace the shop step after the investment gate.
 
 Keep released drawing/model revisions, datum/tolerance notes, fixture setups, measurements, and firmware/PCB revisions together. Preserve safety and calibration; skip production bureaucracy that provides no bench evidence. Archive failing tests rather than hiding them.
 
@@ -460,9 +567,65 @@ Keep released drawing/model revisions, datum/tolerance notes, fixture setups, me
 
 Equipment is reusable capital, not camera material. Do not amortize these purchases into either the B or F prototype BOM. Buy only missing tools.
 
+### Staged equipment policy
+
+The owner intends eventual in-house CNC capability but prioritizes solving
+technical risks before that capital commitment. Purchase equipment against
+the next test's needs, rather than buying the complete ledger at startup.
+
+| Stage | Work / spending basis | Evidence before expanding investment |
+| --- | --- | --- |
+| Electronics and algorithm bench | Existing computer, selected MCU/sensor/display hardware, protected supply and necessary debug/test tools. A printer makes holders and simple fixtures as needed. Development-board purchases remain separate actual costs; B/F bare-part estimates do not include them. | Documented sensor-to-MCU-to-display path, measured acquisition/memory/latency and functioning metering/preview code. |
+| Printed optical fixtures and body mock-up | Printed holders, adjustable carriers, covers and interchangeable packaging panels; purchased rigid base/rails, inserts, screws, shims and independent load support as required. | Fit, control reach, battery/service access and cable routing; measured screen/film-plane reference stability, grain rejection and preview accuracy. A printed mock-up establishes no professional structural or light-sealing qualification. |
+| Selected outsourced precision parts | Purchase only parts whose required datums, stability or mechanism loads exceed the demonstrated printed fixture. CAM/setup, machining, material, inspection, finishing and shipping are Q until quoted. | Controlled model/drawing revision and measured acceptance of the returned parts; revise unresolved optics/mechanisms before ordering a complete chassis. |
+| Eventual owner CNC | W01 and the needed CNC tooling/workholding/extraction; select timing after technical results and actual shop quotations establish the value of frequent in-house revisions. | A viable camera path, defined parts/processes, machine capacity and inspected machining coupons; ownership is not required to finish every preceding test. |
+
+Using the existing ledger's working allowances, **W02 plus W06–W10 totals
+$2,319 for the printer and selected electronics/alignment tools**, versus
+$8,619 for the fully equipped workshop. This is an equipment subset, not
+a complete bench or camera cost or a guaranteed startup budget. Add missing
+printer/material accessories, necessary W11 supplies, delivery/setup, CAD
+license, test/dev boards, fixture materials and quoted outside work as
+applicable; subtract tools already owned. W03's carbon-filled-filament
+accessories are conditional on the chosen material, not a mandatory first
+purchase. Camera parts, bench consumables and reusable equipment remain
+separate; no new all-in staged total is established without those costs.
+
+For outsourced assemblies, replace overlapping ledger allowances with the
+quote's actual inclusions. If the shop supplies stock, do not add that stock
+again under B18/F25 or other included material rows. Itemize external
+CAM/setup/inspection labor separately from owner effort and optional
+engineering assistance. A quotation must also state the revision, quantity,
+material/temper, tolerances, finish and acceptance/inspection deliverables.
+
+### Machine-shop handoff
+
+A printed mock-up tests a CAD design; its measured dimensions are not an
+automatic precision-part specification. Rework/release the underlying
+machining model with functional datums, tolerance stack, material/temper,
+tool access and an inspection plan before requesting production of a part.
+Provide a controlled STEP/native model and dimensioned drawing with the
+same revision. Obtain design-for-machining feedback before release.
+
+The default is for the shop to generate/approve CAM for its own machine.
+Owner-generated CAM/NC code is an option only if the shop explicitly agrees
+and supplies/approves the exact machine/controller, postprocessor, tools,
+stock, workholding and work offsets. Supply editable CAM, setup sheets,
+simulation and inspection requirements as agreed; the shop validates the
+program and first run. Generic mock-up-derived G-code is not a portable
+manufacturing deliverable or a guaranteed saving in setup/programming cost.
+Manufacturer context: [Autodesk NC-program setup and postprocessing](https://help.autodesk.com/view/fusion360/ENU/?contextId=MFG-REF-NC-PROGRAM).
+
+This policy authorizes local preparation only. Sharing proprietary models,
+drawings or programs with a shop/cloud service still requires the owner's
+express authorization for that handoff; no files are sent by this plan.
+
 ### Equipment ledger
 
-P rows are manufacturer listings observed for this revision; E rows are budget allowances, not quotes for a particular model.
+Full eventual-workshop reference, not an immediate shopping list. P rows
+retain the manufacturer listings recorded October 10, 2026; E rows are
+budget allowances, not quotes for a particular model. Refresh prices when
+an actual purchase is planned.
 
 | ID | Workshop asset | Lean | Working | Higher |
 | --- | --- | ---: | ---: | ---: |
@@ -481,6 +644,7 @@ P rows are manufacturer listings observed for this revision; E rows are budget a
 
 ### CNC: Nomad 4
 
+- Deferred ownership candidate under the staged policy; targeted outsourced machining is permitted before purchase. Its shop costs remain Q until quoted.
 - **Anchor price: $5,400 P.** [Carbide 3D Nomad 4 listing](https://shop.carbide3d.com/products/nomad-4).
 - Listed travel is 10 × 8 × 3.5 inches. Verify stock, vise/fixture, tool and clearance fit in the usable setup; travel is not guaranteed full-body machining capacity.
 - Start with simple carriers and mirror/shutter fixtures in 6061-T6, generous tool radii, planar datums and accessible fasteners. Avoid elaborate packing and deep inaccessible pockets.
@@ -492,6 +656,7 @@ P rows are manufacturer listings observed for this revision; E rows are budget a
 
 - **Anchor price: $1,299 P for an assembled machine.** Current vendor listing is [CORE One+](https://www.prusa3d.com/p/core-one-plus/); use this price for the requested CORE One-class budget, not the cheaper kit.
 - Print optical carriers, covers, fit gauges and ergonomic mock-ups; dimensional/thermal stability and light tightness must be measured.
+- A modular body mock-up may carry electronics for packaging/viewing tests, with optics and mechanisms independently supported as required. Use it to investigate component fit, controls, harness routing and service access; it is not the CNC primary chassis or a qualified light-tight film body.
 - Chopped-carbon-filled filament is not continuous-fiber reinforcement. Use an appropriate abrasion-resistant nozzle, drying and print surface; W03 is the setup allowance.
 - Filament consumed in camera parts belongs to their material rows, not a second workshop stock charge. Do not assume a printed part replaces a precision 6061 datum without evidence.
 
@@ -510,5 +675,18 @@ W10 covers basic dimensional and optical alignment tools. Use targets and repeat
 
 ### Final workshop cash distinction
 
-Working case: **$8,619 equipment + $400 initial delivery/setup + $680 first-year CAD = $9,699**, before tax. Separately, the **complete camera prototype** is **$2,877 parts/accessories or $4,206 with prototype expendables, reserve and shipping**. Combined **$13,905** assumes a new workshop and owner implementation. The earlier **$1,222 bench** is a different, incomplete scope; do not add it wholesale. Optional paid engineering is separately modeled at **$10,000**.
+Full owner-machining reference: **$8,619 equipment + $400 initial delivery/
+setup + $680 first-year CAD = $9,699**, before tax. The current camera
+estimate has **$2,307 in parts excluding F15–F17**, or a **$3,494 cash base**,
+plus Q for the custom VCA mirror/shutter, their reserve and development.
+The reference base with a full workshop is **$13,193 plus open costs**,
+not a complete budget. The staged route defers CNC and adds quoted outside
+machining as needed.
+
+The bench is a separate **$855 parts / $1,043 cash base excluding
+B14–B16**, plus their Q mechanisms, reserve and trials. Its old $1,222
+complete-bench allowance is superseded; never add the entire bench to F.
+Optional review/support remains **$10,000**, not a complete custom-
+development quotation. Incremental mount/power safety hardware also needs
+the implementation/recost review identified at the start of this plan.
 

@@ -35,13 +35,15 @@ Read these before proposing or changing a design decision:
 | File | Authority |
 | --- | --- |
 | `ABBE_Shared_Architecture.md` | Cross-format optical, electronics, power, firmware, manufacturing, and transport architecture. |
+| `shutter.md` | Custom VCA shutter, timing/feedback, damping, emergency closing energy, 2 fps and format derivatives. |
+| `mirror.md` | Preferred VCA primary-mirror study, clearance/inertia, vibration control, registration and integrated cycle. |
 | `ABBE_Component_Candidates.md` | Dated, manufacturer-sourced investigation shortlist; parts and custom assembly approaches are not selected or qualified BOM entries. |
 | `build.md` | Parts/assembly inventory, cost-ledger IDs, prototype stages, and workshop tooling; estimates and public prices are not supplier quotations or qualified selections. |
 | `README.md` | Project entry point, document map, repository handling, and licensing overview. |
 | `LICENSE` | Proprietary commercial licensing notice; no open-source or public commercial-use grant. |
 | `ABBE_645_Product_Spec.md` | First-product requirements and 645-specific constraints. |
 | `ABBE_67_Product_Spec.md` | 6x7 product study and its format-specific constraints. |
-| `ABBE_67_Concept_Protected_v6.md` | Recovered concept/requirements source; mine it for lost product requirements, but do not let it silently override newer shared or product-specific mechanical decisions. |
+| `old/ABBE_67_Concept_Protected_v6.md` | Recovered concept/requirements source; mine it for lost product requirements, but do not let it silently override newer shared or product-specific mechanical decisions. |
 | `B7E9B1F9-6F92-4160-AFF4-299A4962CED1.png` | ABBE 645 industrial-design/reference rendering; it is not an engineering drawing or a frozen dimensional specification. |
 
 The Markdown specifications are confidential proprietary concept
@@ -91,6 +93,20 @@ assumptions from the recovered v6 or older cost tables.
   CORE One-class $1,299, cutters/workholding and basic electronics tools.
   Fusion is a recurring license, not camera material or one-time equipment.
 
+**Owner-directed investment staging — October 10, 2026:** start with
+necessary electronics tools and printed fixtures/body mock-ups; resolve
+what can be tested before committing to eventual CNC ownership. Selected
+precision parts may be machined externally once controlled requirements
+and inspection plans exist. This supersedes any full-workshop-upfront
+assumption while preserving the complete camera and CNC 6061-T6 chassis
+target. Retain full owner-machining totals as a reference scenario; quote
+outside CAM/setup/machining/inspection separately and replace overlapping
+raw-material allowances. A printed mock-up is not a released machining
+specification. Give a shop controlled CAD/drawings; owner-generated NC
+requires its explicit agreement and exact approved machine/postprocessor,
+tools, stock, workholding, offsets, simulation and inspection plan. The
+staging instruction does not authorize sending proprietary files externally.
+
 **Engineering gates:** H563 lacks native DSI display output; the example
 ECX339A is LVDS, not MIPI. Investigate a graphics-capable single MCU such
 as U5A9 plus documented camera/display bridges, or reselect compatible
@@ -104,15 +120,45 @@ subtotal. Native lenses, powered adapters, gaze/subject tracking and
 commercial lifetime/environmental qualifications stay separate. Manual
 lenses do not gain powered aperture/AF control by virtue of this scope
 expansion. Shutter speed/sync targets are explicit prototype studies,
-not established product ratings; a serviced donor is an allowed prototype
-investigation, not a production-sourcing decision.
+not established product ratings.
+
+**Owner-directed mechanism design — October 10, 2026:** design a new
+645 focal-plane shutter from the ground up under `shutter.md`; this
+supersedes donor-first and purchased-complete-shutter routes. Use
+direct VCA drive for the shutter and investigate VCA for the primary
+mirror as the preferred direction. This owner refinement supersedes
+exposure springs, release electromagnets/sears and separate cocking/
+return drives. `mirror.md` specifies controlled motion, active braking and repeatable
+optical registration. Target 2 fps (500 ms complete short-exposure cycle,
+including film advance/reset); approximately 8 s for 16 frame cycles.
+Parameterize the 645 mechanisms for later formats, revalidating mass,
+VCA/current/braking loads, emergency energy, trajectories, seals and timing. Proportional CAD
+derivatives do not establish identical speed/sync or mirror-settling
+performance. Initial mechanism/drive choices are hypotheses. F15–F17
+are Q until itemized; old $60 mirror/$450 donor/$60 shutter-actuation
+allowances no longer price the new complete mechanisms.
 
 ## Current product baseline
 
 ### ABBE 645 (first candidate product)
 
-- Nominal film frame: approximately **56 x 41.5 mm**; target yield:
-  approximately **15–16 exposures per 120 roll**.
+- Latest owner direction October 11, 2026: Fujifilm GA645i replaces
+  Contax 645 as the preferred compact integrated-body visual reference,
+  with interchangeable lenses for ABBE. Use an integrated film compartment
+  and loading door, not a detachable film-back module. Retain the structural
+  battery grip, central reflex/mount projection, upper EVF, portrait gate
+  and current mirror/screen/relay architecture. Fuji's fixed-lens,
+  non-reflex optical layout is not adopted; its dimensions do not
+  establish ABBE fit. Contax remains a shutter-performance benchmark.
+  Approximately
+  USD $3,000 body-only is the proposed price target, not a validated
+  manufacturing margin or sales forecast. Details and sourced reference
+  dimensions are in ABBE_645_Product_Spec.md.
+- Latest owner-confirmed gate: **portrait, 41.5 mm horizontal × 56 mm
+  vertical**, superseding the earlier October 11 landscape instruction.
+  Select left supply → gate → right take-up, advancing 41.5 mm plus
+  qualified spacing, targeting 15–16 frames. Exact count/start/end and
+  complete film-path geometry still require real-film validation.
 - 645 is deliberately first because it lowers mirror, gate, shutter,
   and packaging risk while proving reusable systems.
 - Its legacy-adapter opportunity also permits real-world validation and
@@ -126,6 +172,25 @@ investigation, not a production-sourcing decision.
 - The substantial right-hand grip is a structural part of the chassis,
   houses the removable battery, and must carry camera-plus-heavy-lens
   loads.  It is not a bolt-on motor-drive-style battery grip.
+- Owner refinement: preserve ample finger space between the central
+  forward mirror/mount projection and integrated right grip, including
+  larger hands and gloves. ABBE_645_Product_Spec.md studies 23/26/30 mm
+  clear channels, starting at 23 mm measured against the actual lens
+  collar/barrel. These are mock-up inputs, not validated population limits.
+- Latest owner refinement October 11, 2026: target width below 178 mm;
+  r05 compares 175 W × 140 H × 90 D mm, rear body 40 mm, excluding
+  mount ring/lens/eyecup. R5 owner measurements inform a 33 mm grip and
+  23 mm trial clearance at a 74 mm comparison collar; actual native optics
+  and large-hand comfort remain qualification gates. Left support remains
+  integral, 12 mm wide × 5 mm forward, within the overall width.
+  Owner-measured Pentax cavities: 26 mm diameter × 69.56 mm axial.
+  The lateral study budgets 100 mm core + two cavities + 3 mm gaps/walls
+  = 164 mm rear span, 175 mm with forward grip. Portrait and lateral feed
+  are selected; actual count/spacing and full fit remain unqualified.
+  r04 landscape is superseded; do not restore r03 geometry wholesale.
+  The 96 mm old serial depth conflict remains open. Compare mechanical rotating seats, retractable
+  loading plungers, keyed take-up coupling and manual retention latches;
+  only take-up needs wind power. Measure end hardware and real rolls.
 
 ### ABBE 67 (follow-on product study)
 
@@ -205,6 +270,18 @@ optical, transport, ergonomics, and validation work.  Never treat the
   apparent view, readable overlays, measured latency and low-light use.
   Manual wheel/slider is the optical diopter baseline, independent of
   screen/film-plane calibration.
+- Owner clarification, October 10, 2026: long-exposure simulation is a
+  **brightness preview under steady illumination**. Scale corrected short
+  viewing-sensor measurements to the selected exposure duration, then map
+  through calibrated film-exposure/EI/profile behavior into EVF brightness.
+  It does not predict motion or require exposure-length image accumulation.
+  Reuse the single-MCU viewing pipeline; measure incremental load and
+  photometric calibration rather than assuming a compute-cost increase.
+  Keep reciprocity guidance and explicit Low-Light Assist distinct; see
+  `ABBE_Shared_Architecture.md` for equations, confidence and validation
+  requirements. Study integration duration, actual sampling frequency,
+  metering smoothing and EVF update latency separately; no 100/200 ms
+  duration or nominal rate is selected before measured acceptance.
 - EVF Active Focus Point selects regions automatically, not by joystick.
   Persistent setting or at least two assignable physical rear controls
   must invoke it at the eye. Eye presence is not eye-gaze tracking;
@@ -215,11 +292,17 @@ optical, transport, ergonomics, and validation work.  Never treat the
 
 ### Film transport
 
-- 120 film feeds supply spool -> film gate -> take-up spool; there is no
-  rewind.
+- 120 film transfers from supply spool -> film gate -> take-up spool,
+  using industry-standard 120 spools. The camera includes one empty
+  take-up spool. Viewed from the open rear, load a fresh roll on the left
+  and take up on the right; after removing the completed roll, move the
+  now-empty left spool to the right and load the next roll on the left.
 - Measure actual linear film/backing-paper travel with a guide roller or
   equivalent, rather than relying on take-up-spool rotation whose radius
   varies across a roll.
+- A shorter installed route does not shorten per-frame advance. Compare
+  tension, guide/bearing friction, energy per advance and scratches/wear
+  before claiming a power or lifetime benefit from closer spool spacing.
 - A reusable film-motion sensing module is desirable.  Its target
   distance, spacing, acceleration, deceleration, tension, and recovery
   behavior are format-calibrated.
@@ -254,15 +337,102 @@ optical, transport, ergonomics, and validation work.  Never treat the
   window or upper-housing component; aluminum is not a radio-transparent
   enclosure.
 
+- Owner direction: small body increases (for example 3 mm where useful)
+  are acceptable to avoid extreme packaging and unnecessary pocket/
+  cosmetic tolerances. Preserve actual optical, blade-motion and light-
+  sealing precision. The folding-blade shutter study reserves approximately
+  130 × 110 × 24 mm including its local driver/safety bay under
+  `shutter.md`; a compact VCA comparison targets 130 × 100 × 16 mm
+  by shortening/reducing the depth of the former cocking-drive bay.
+  Keep the earlier reservation until fit is proved. Both are studies with VCA/feedback/
+  emergency-store fit unproved, not released
+  body dimensions. Use LaTeX for formal equations in shutter.md/mirror.md,
+  above retained plain text equivalents with the explanatory note.
+  Those blocks are reference fit studies, not mandatory compact-body
+  envelopes. The latest sub-178 mm target requires distributed/floor
+  electronics/closing-energy and real actuator/linkage layout comparisons.
+  The new portrait study retains short-side 41.5 mm shutter travel,
+  now horizontal, and the 100 × 100 × 16 mm core. Vertical 56 mm travel
+  with an approximately 86 × 120 mm four-blade comparison is an alternative
+  needing different speed/force/storage sizing, not automatically adopted.
+  The earlier 86 × 114 mm comparison does not retain the revised end bands.
+  r05 retains measured 26 mm cavity references; full mechanism fit and
+  frame spacing/count remain unqualified. Mirror coverage/sweep must be
+  reworked for the taller gate; old carrier dimensions are not a fit proof.
+
+- Owner directs using the 645 floor space: first study the geared rotary
+  film motor below the right take-up spool; compare a central-floor mirror
+  VCA/linkage with the side rotary VCA. Reserve separate rear-floor regions
+  for shutter drivers and isolated emergency closing-energy hardware,
+  alongside tripod structure, wiring, thermal and service clearances.
+  Moving the mirror VCA alone does not remove 18 mm from overall width.
+  The narrower 86 × 120 mm shutter comparison could target 168 mm outer
+  width, but increased force and floor/height/depth fit remain unproved;
+  the current outer study remains 175 × 140 × 90 mm.
+
+- `mirror.md` contains a proposed 645 isometric mock-up: 90 × 75 × 75 mm
+  shell, +18 mm side VCA and +35 mm upper viewing allowances, yielding
+  a 108 × 110 × 75 mm mirror/viewing block. These are unvalidated fit
+  studies, not body dimensions or a chosen optical prescription. The
+  serial mirror-box/shutter/film stack exceeds the earlier 55–58 mm
+  register study; resolve ray-envelope mirror size, pivot and shutter
+  placement before freezing the mount or asserting adapter compatibility.
+  This is a bench dummy, not a required camera shell size. Its 96 mm
+  serial front-to-film depth fails the new 90 mm outer body target; smaller
+  full-field ray/sweep geometry must be proved before adopting that target.
+
 ### Lenses and metadata
 
 - Native electronic lenses use a robust common mount protocol for AF,
   aperture control, and calibrated metadata.
 - The body-integrated focal-plane shutter is the launch baseline.
-  Leaf-shutter interoperability is a future investigation, not a launch
-  requirement.
+  Owner refinement October 11, 2026: the 645 study now targets
+  30 s–1/4000 s plus Bulb and 1/125 s normal flash sync, matching the
+  historical Contax 645 benchmark. These supersede the 1/2000 s endpoint
+  and 1/60 sync goal/1/30 fallback; slower settings remain development
+  checkpoints, not accepted lower product objectives. No achieved rating or inherited larger-format speed
+  is implied. Prefer measured blade opacity/durability over minimum
+  thickness; no material or thickness is selected. VCA drive is the
+  shutter direction; actual actuators and performance remain unqualified.
+  Owner direction, October 10, 2026 adds optional native leaf-shutter lens
+  interoperability to current shutter/mount interface design, superseding
+  its earlier interface deferral. Higher sync needs a qualified body/
+  lens/flash combination; the physical lens program remains separate.
+  645 body sync: qualify 1/30 and 1/60 s before the 1/125 s objective
+  from actual travel/flash timing. The revised 6 ms traverse is a
+  hypothesis; the old 8 ms leaves no ideal window at 1/125 s. Preserve film-safe leaf-close/body-open sequencing,
+  capability discovery, fault closure and honest mode/limit indication.
 - Record loaded-film box speed and photographer-selected exposure index
   as distinct metadata.
+
+### Film protection during shutdown and lens removal
+
+- Close/verify the body shutter before usable battery power is exhausted;
+  retain gate coverage mechanically without continuous power. A 3%
+  indicated-charge reserve is a test hypothesis, increased as measured
+  energy/voltage, load, aging, temperature and gauge uncertainty require.
+  Admit exposures only with completion and safe-stop margin; supervise
+  Bulb, inhibit advance/reset during shutdown and preserve uncertain frames.
+- Independent undervoltage/watchdog driver override and an isolated
+  electrical closing-energy store must address sudden pack removal/
+  protection cutoff, including VCA closure, sensing and persistence.
+  Monitor reserve readiness before opening; coil-current removal alone
+  cannot close the gate. Reserved charge cannot help after pack disconnection. Physical jams
+  remain faults, not guaranteed closures.
+- Sense lens/adapter release before bayonet unlocking; permit removal only
+  with confirmed body coverage. A positive interlock must support passive
+  adapters and an unpowered body. Empty/unlocked mount inhibits exposure;
+  mirror/leaf closure or after-the-fact lens absence is insufficient.
+  Detailed geometry/thresholds remain open under `shutter.md`.
+
+- Owner corrected the shutter endurance target to 100,000–150,000 cycles;
+  the earlier number omitted a zero. This is a professional product design
+  objective, not an achieved lifetime or published rating.
+  Define conditions, sample/failure basis and service intervals first.
+  The quoted dual-mirror AF proposal is not adopted: retain the opaque
+  primary mirror and screen/relay/one-CMOS metering/contrast/peaking path.
+  Fixed-pivot rotary VCA is the preferred mirror investigation; map
+  lens/screen clearance and actual inertia before calculating torque.
 
 ## Deliberately open decisions — do not present as settled
 
@@ -276,9 +446,10 @@ optical, transport, ergonomics, and validation work.  Never treat the
 - Exact single-MCU/video chain, standard bridges, panel timing/mapping,
   framebuffer budget, supported EVF resolution/refresh and four-layer
   package/routing feasibility. Example parts are not a purchase-ready set.
-- Shutter model and performance envelope; flash synchronization,
-  maximum speed, durability, acoustic/vibration behavior, and service
-  strategy are not yet specified.
+- Detailed custom-shutter geometry/materials and measured performance
+  envelope; 645 30 s–1/4000 s, Bulb, 1/125 sync and complete 2 fps are design
+  objectives requiring qualification. Durability, vibration limits and
+  service details remain open under `shutter.md` and `mirror.md`.
 - Battery chemistry/package capacity, peak-current budget, connector,
   charge rates, thermal limits, removed-pack charging design, and field
   runtime targets.  A 2S 7.2–7.4 V pack is only a study starting point.
@@ -357,15 +528,18 @@ Current staged prototype priority:
    shutter-timer/interrupt/DMA behavior.
 3. Design a 645 mirror/screen/relay bench with film-plane reference and
    fixed reduction optics; measure focus agreement and grain rejection.
-4. Build a conservative full-645-aperture shutter test mechanism;
-   instrument timing, clearance, light leaks and fault shutdown.
+4. Follow `shutter.md`/`mirror.md`: characterize VCA force/torque/current,
+   feedback trajectories, active braking and isolated emergency closure;
+   build the full-645 pair and mirror
+   rig, instrument timing, clearance, light leaks and fault shutdown.
 5. Release small fixture revisions with datums, machining setup and
    inspection records; use print → CNC → measure → revise loops.
 6. Integrate automatic 120 transport, full CNC enclosure, grip battery/
    charging, rear UI and wireless; record real-film results and offline
    operation. A populated BOM is not a functional prototype.
-7. Verify complete-camera shutter targets and measured exposure
-   uniformity; never transfer a donor's factory rating without retesting.
+7. Verify custom-shutter exposure uniformity/sync, mirror registration/
+   settling and the complete real-film 2 fps cycle; then qualify each
+   larger-format mechanism derivative.
 
 Native-lens programs, advanced recognition and commercial qualification
 remain separate from prototype material cash. Structural/power, transport,

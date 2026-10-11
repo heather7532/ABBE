@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" compressed="false" type="device">
+  <diagram id="ABBE645BodyGripR01" name="645 body and grip study r01">
+    <mxGraphModel dx="1320" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1320" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ABBE 645 | Body shape and hand-clearance study" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=28;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="20" width="1210" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="First mock-up: 220 W × 140 H × 135 D mm • Optional left support: +15 mm width • Lens / eyecup excluded" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="68" width="1210" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="top-title" value="TOP VIEW — photographer behind camera at bottom" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="124" width="735" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="body-top" value="" style="rounded=1;arcSize=8;html=0;fillColor=#F1F5F9;strokeColor=#172B4D;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="260" width="660" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="left-pad-top" value="" style="rounded=1;arcSize=8;html=0;fillColor=#475569;strokeColor=#172B4D;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="270" width="45" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="mirror-top" value="" style="rounded=0;arcSize=8;html=0;fillColor=#DBEAFE;strokeColor=#0284C7;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="275" y="180" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vca-top" value="" style="rounded=0;arcSize=8;html=0;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="221" y="256" width="54" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="shutter-top" value="" style="rounded=0;arcSize=8;html=0;fillColor=#E2E8F0;strokeColor=#64748B;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="336" width="390" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="right-grip-top" value="" style="rounded=1;arcSize=8;html=0;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="190" width="135" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="battery-top" value="" style="rounded=1;arcSize=8;html=0;fillColor=#A7F3D0;strokeColor=#047857;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="666" y="275" width="104" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="left-spool-top" value="" style="rounded=1;arcSize=8;html=0;fillColor=#FFF7ED;strokeColor=#B45309;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="132.5" y="376" width="105" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="right-spool-top" value="" style="rounded=1;arcSize=8;html=0;fillColor=#FFF7ED;strokeColor=#B45309;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="582.5" y="376" width="105" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="finger-channel" value="" style="rounded=0;arcSize=8;html=0;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="545" y="188" width="105" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="lens-collar" value="" style="rounded=0;arcSize=8;html=0;fillColor=#CBD5E1;strokeColor=#172B4D;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="275" y="158" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="large-lens-collar" value="" style="rounded=0;arcSize=8;html=0;fillColor=none;strokeColor=#B45309;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="149" width="330" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="axis" style="endArrow=none;startArrow=none;html=0;strokeColor=#0284C7;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="149" as="sourcePoint" />
+            <mxPoint x="410" y="452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mirror-top-label" value="Central mirror-box projection&#10;90 mm wide / 75 mm deep" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#0284C7;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="286" y="206" width="248" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="grip-top-label" value="Integrated&#10;right-hand grip" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="654" y="197" width="127" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="battery-top-label" value="Protected&#10;removable pack" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#047857;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="667" y="288" width="102" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="left-spool-label" value="Supply roll&#10;rear pocket" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#B45309;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="136" y="386" width="99" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="right-spool-label" value="Take-up roll&#10;behind grip" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#B45309;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="585" y="386" width="100" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="shutter-top-label" value="130 mm shutter/bay allowance — overlay in CAD" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="172" y="336" width="386" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="left-pad-label" value="Left&#10;support&#10;15 mm" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="31" y="294" width="45" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="finger-dim" style="endArrow=open;startArrow=open;html=0;strokeColor=#047857;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="545" y="170" as="sourcePoint" />
+            <mxPoint x="650" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="finger-dim-label" value="35 mm&#10;clear target*" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="548" y="121" width="104" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="lens-leader" style="endArrow=none;startArrow=none;html=0;strokeColor=#B45309;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="157" as="sourcePoint" />
+            <mxPoint x="187" y="174" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lens-label" value="Dashed: 110 mm collar&#10;leaves only 25 mm gap" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#B45309;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="63" y="180" width="175" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="body-width" style="endArrow=open;startArrow=open;html=0;strokeColor=#172B4D;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="491" as="sourcePoint" />
+            <mxPoint x="785" y="491" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="body-width-label" value="220 mm chassis / grip width" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="457" width="660" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="pad-width" style="endArrow=open;startArrow=open;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="516" as="sourcePoint" />
+            <mxPoint x="785" y="516" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pad-width-label" value="235 mm including the proposed left support" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="125" y="531" width="660" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="front-title" value="FRONT SILHOUETTE — right-hand grip appears on the left" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=18;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="584" width="755" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="front-body" value="" style="rounded=1;arcSize=8;html=0;fillColor=#F1F5F9;strokeColor=#172B4D;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="676" width="440" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="front-grip" value="" style="rounded=1;arcSize=8;html=0;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="676" width="90" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="front-mirror" value="" style="rounded=0;arcSize=8;html=0;fillColor=#DBEAFE;strokeColor=#0284C7;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="716" width="180" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="front-view-module" value="" style="rounded=1;arcSize=8;html=0;fillColor=#BFDBFE;strokeColor=#0284C7;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="646" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="front-left-pad" value="" style="rounded=1;arcSize=8;html=0;fillColor=#475569;strokeColor=#172B4D;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="721" width="30" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="front-collar" value="" style="rounded=1;arcSize=8;html=0;fillColor=#E2E8F0;strokeColor=#172B4D;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="716" width="180" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="front-collar-label" value="Native mount&#10;geometry open" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=15;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="328" y="773" width="164" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="front-view-label" value="Screen / relay / CMOS&#10;+ integrated eye-level EVF" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#0284C7;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="325" y="655" width="170" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="front-grip-label" value="Right&#10;battery&#10;grip" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="163" y="756" width="84" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="front-pad-label" value="Left support&#10;replaceable skin" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="638" y="760" width="133" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="front-finger-dim" style="endArrow=open;startArrow=open;html=0;strokeColor=#047857;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="722" as="sourcePoint" />
+            <mxPoint x="320" y="722" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="front-finger-label" value="35 mm*" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="251" y="685" width="69" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="front-height" style="endArrow=open;startArrow=open;html=0;strokeColor=#172B4D;strokeWidth=1.3;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="107" y="636" as="sourcePoint" />
+            <mxPoint x="107" y="916" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="front-height-label" value="140 mm&#10;height" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="35" y="758" width="65" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="front-caution" value="Silhouette is a body mock-up; mount, eye relief and control positions remain open." style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="160" y="928" width="630" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-title" value="Hand space drives the grip" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=23;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="134" width="420" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-hands" value="* 35 mm is a first trial, not a validated&#10;large-hand clearance. Compare 30 / 35 / 40&#10;with bare and gloved hands, loaded lenses,&#10;portrait grip, shutter and wheel reach.&#10;Measure against the nearest barrel / collar,&#10;not only the 90 mm mirror-box shell." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#172B4D;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="184" width="415" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-lens-title" value="A wider lens changes the body" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#B45309;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="352" width="420" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-lens" value="90 mm collar → 35 mm clear channel.&#10;110 mm collar → 25 mm in this mock-up.&#10;Moving the grip 10 mm outward restores&#10;35 mm and makes the chassis 230 mm wide&#10;(245 mm with the left support)." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#B45309;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="395" width="415" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-philosophy" value="Mirror/VCA and shutter/bay outlines occupy&#10;different depths. Spool pockets are placeholders;&#10;measure real rolls and complete film paths.&#10;Right pack is ahead of the take-up chamber.&#10;Left VCA placement is only a comparison,&#10;chosen here to keep the finger channel clear." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#172B4D;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="550" width="415" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-depth-title" value="Depth and register remain studies" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="718" width="415" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="panel-depth" value="135 mm is an outer mock-up depth budget.&#10;The current serial box/shutter study reaches&#10;96 mm to film; it does not qualify a mount.&#10;The earlier 55–58 mm register and adapter&#10;opportunities still need geometric resolution." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="764" width="415" height="101" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-rule" style="endArrow=none;startArrow=none;html=0;strokeColor=#CBD5E1;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="55" y="989" as="sourcePoint" />
+            <mxPoint x="1265" y="989" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="status" value="PROPOSED PACKAGING • No released CAD, fit, mass or drop rating • Views use different scales" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="1004" width="1210" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="CONFIDENTIAL / PROPRIETARY • Heather Gulledge / Alpenlogic, LLC • r01 • October 10, 2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="1065" width="1210" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

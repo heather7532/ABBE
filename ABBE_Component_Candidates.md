@@ -323,6 +323,13 @@ These do not replace a charger or a complete qualified pack. Validate
 protection FETs, fusing, thermistors, fault independence, and safe battery
 removal under camera load.
 
+Qualify the owner-directed provisional 3% shutdown reserve against
+load/temperature/aging-dependent usable energy, voltage sag, gauge error
+and protection cutoff. Verify early shutter closure, unpowered retention,
+sudden-disconnection closure and persistent state recovery under
+[shutter.md](shutter.md#battery-reserve-and-film-safe-shutdown). No gauge
+candidate or percentage alone establishes film-safe shutdown.
+
 ## Optical and exposure assemblies
 
 Complete medium-format screen/relay, mirror, gate, and shutter assemblies have
@@ -347,8 +354,9 @@ Eyepiece diopter is separate and cannot correct screen-to-film misalignment.
 
 | Approach | Benefit | Main qualification work |
 | --- | --- | --- |
-| **Geared motor/cam with controlled acceleration and positive stops** | Explicit mechanical sequencing and programmable settling behavior. | Noise, impulse, repeatability, wear, return registration, and jam recovery. |
-| **Direct-drive actuator with position feedback** | Potentially less gearing and tunable motion. | Holding power, heat, controller complexity, stable end positions, and failure-safe behavior. |
+| **Rotary VCA / limited-angle torquer at a fixed mirror pivot** | Owner-preferred VCA direction; first study in [mirror.md](mirror.md), superseding spring/sear/geared-return motion. | Swept lens/screen clearance, actual inertia, torque versus angle, current/voltage, angle feedback, active braking, unpowered retention and optical registration. No selected actuator or proven fit. |
+| **Linear VCA with short linkage** | Active central-floor comparison under the owner's 645 packaging direction; compare with side rotary drive. No selected part or demonstrated fit. | Lever ratio, compliance/lost motion, reflected inertia, stroke, moving cables/magnets, tripod/driver keep-outs and all mirror timing/registration tests. |
+| **Progressive brake / rotary or eddy-current damping** | Investigate reduced launch/stop vibration and rebound. | Size, drag, temperature, aging, magnetic interference and measured settling; damping must not define the optical stop. |
 
 Use **one primary mirror only**, with repeatable down/up stops, position
 sensing and clearance. No sub-mirror, secondary linkages or second-mirror
@@ -360,15 +368,41 @@ mirror actuators.
 
 | Approach | Role | Main qualification work |
 | --- | --- | --- |
-| **Workshop-built full-645-aperture curtain/blade test mechanism** | Active B3 material allowance; conservative initial speeds, owner fabrication. | Clearance, light sealing, opening/closing timing, repeatability, mirror interlocks and measured exposure at the film datum. No claimed professional speed/life rating. |
-| **Compatible documented/serviced 645 donor mechanism** | First full-camera investigation; F16 budgets $450 E, not a quote or production selection. | Full aperture, condition, actual installed timing/uniformity, drive interface and delivered service/part price. No qualified supplier is selected. |
-| **New commercially supplied compatible 645 mechanism** | Full-performance alternative, Q pending supplier/design. | Source and quote a real module; prove aperture, speed/sync, lifetime and control interface. Its cost may exceed the donor allowance. |
+| **Custom guided blade packs with one VCA per curtain** | Owner-selected direct drive; four blades per pack is the initial geometry study in [shutter.md](shutter.md). Replaces spring/sear/cocking baseline. | Opacity/fatigue, guided overlap, actual force/current/voltage, matched feedback trajectories, covered return, active braking, isolated emergency closing energy and complete 2 fps. F16/F17 are Q. |
+| **Rolled flexible curtains with VCA leading-edge drive** | Separate geometry alternative if blade-pack trials justify comparison. | Winding/tape/bend fatigue and changing inertia/radius in addition to the same timing/safety qualification; not a drop-in substitute. |
 
 A 35 mm shutter opening does not cover 645. The complete prototype studies
-30 s–1/1000 s plus Bulb and 1/60 s sync; these are unvalidated targets,
+645 30 s–1/4000 s plus Bulb and 1/125 s normal sync following owner
+refinement October 11, 2026; 1/2000 s and 1/30–1/60 sync remain
+development checkpoints, not accepted lower product objectives. These are unvalidated targets,
 not frozen product claims. B3's slow proof mechanism is insufficient for
-that complete scope. Donor factory ratings do not automatically transfer;
-new commercial supply and professional lifetime remain unquoted.
+that complete scope. Owner direction, October 10, 2026 supersedes donor-
+first and complete-module purchasing: design the mechanism ourselves,
+with qualified purchased subcomponents/specialist processes as needed.
+Scale the parameterized design to other formats with independent
+mechanical/timing verification. The owner-corrected shutter endurance target
+is 100,000–150,000 cycles; actual lifetime remains unvalidated.
+
+Compare modest blade-thickness increases for measured opacity, wear/life,
+stiffness, mass and pack clearance. Carbon/CNT materials remain
+unqualified; VCA drive is selected as an architecture direction, with
+actual components and performance unqualified. Lens-release sensing
+and a positive unlock interlock must verify body coverage before removal,
+including passive adapters and an unpowered body; mount implementation
+and any additional parts remain open.
+
+Owner direction also adds optional native leaf-shutter interoperability
+to current body/mount design for higher qualified flash sync. Define
+capability/timing contacts, fully-open body state and film-safe sequencing
+under [shutter.md](shutter.md#optional-leaf-shutter-lens-mode). The lens
+mechanism itself is a separate optional program, not a selected part.
+
+Actuator/control principles: [H2W voice-coil control](https://www.cdn.h2wtech.com/category/voice-coil-stages)
+and [H2W linear/limited-angle motion integration](https://h2wtech.com/page/linear-stages).
+These are manufacturer technology leads, not a selected compact camera
+actuator, documented body fit or quote. Obtain exact force/torque curves,
+stroke, resistance/inductance/back EMF, moving mass, thermal/current
+limits, feedback interface, dimensions, lifecycle and delivered price.
 
 ### Film gate and pressure plate
 

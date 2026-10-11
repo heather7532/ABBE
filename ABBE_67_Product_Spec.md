@@ -30,6 +30,20 @@ This remains a deferred format study. The active B2/B3 bench and its
 costs in [build.md](build.md) prove the 645 path first; 67 screen/relay,
 mirror, shutter and packaging geometry require their own validation.
 
+Owner direction, October 10, 2026: derive a parameterized custom shutter
+and primary mirror from the 645 designs in [shutter.md](shutter.md) and
+[mirror.md](mirror.md). VCA shutter drive, the preferred VCA mirror study, vibration mitigation and
+the complete 2 fps objective carry into the format study. Recalculate
+travel, inertia, actuator/current/braking loads, shutdown energy and packaging; qualify exposure,
+sync, focus registration and cycle timing in the dedicated 67 body.
+
+Include the optional native leaf-shutter lens/body interface defined in
+[shared architecture](ABBE_Shared_Architecture.md#optional-leaf-shutter-interoperability).
+Higher sync requires qualified lens/flash timing. The focal-plane 1/60 s
+goal and 1/30 s fallback require separate 67 travel/sync verification.
+The October 11 increase to 1/4000 s and 1/125 sync is a 645 owner target;
+it does not automatically change this larger-format study's objectives.
+
 The nominal 56 x 70 mm frame has an approximately 89.6 mm diagonal;
 native lenses must cover that image circle with appropriate engineering
 margin.  The central body envelope is determined first by native lens
@@ -41,7 +55,12 @@ constraints.
 ## Film transport
 
 Automatic transport moves film from supply spool through the gate to the
-take-up spool; there is no rewind. The shared linear film-motion
+take-up spool using industry-standard 120 spools. The camera includes one
+empty take-up spool. After unloading a completed roll, the photographer
+moves the empty left-hand supply spool to the right-hand take-up position
+and loads a fresh roll on the left, following the
+[shared loading cycle](ABBE_Shared_Architecture.md#path-and-roll-behavior).
+The shared linear film-motion
 architecture is calibrated for 6x7 frame length, spacing, tension,
 motor, and geometry.
 

@@ -25,6 +25,8 @@ The final photograph is exposed directly onto 120 film.
 | [10. Film data and connectivity](#10-film-data-and-connectivity) | Profiles, rolls, frames, contact sheets, metadata, and external systems. |
 | [11. Verification and decisions](#11-verification-and-decisions) | Qualification evidence and remaining decisions. |
 | [Component shortlist](ABBE_Component_Candidates.md) | Two or three researched parts or engineering approaches per open assembly choice. |
+| [Shutter design](shutter.md) | Custom VCA 645 shutter, timing, vibration, shutdown energy, 2 fps and format derivatives. |
+| [Mirror design](mirror.md) | Preferred primary-mirror VCA study, damping, optical registration and cycle verification. |
 | [Build and cost plan](build.md) | Identified inventory, prototype costs and stages, and workshop tooling. |
 
 **Reading convention:** requirements describe the current architecture;
@@ -53,12 +55,28 @@ prototype) ledgers, optional paid assistance and reusable workshop costs.
 - Complete CNC enclosure/integral grip, automatic 120 transport, full
   controls, protected removable battery, USB-C charging and wireless are
   **now costed prototype assemblies**, not omitted backlog.
-- Raw 6061-T6, simple hardware, owner-operated CNC/printing and feasible
-  2–4-layer boards remain the material basis. No mass-production tooling,
+- Raw 6061-T6, simple hardware, owner-led fabrication and feasible
+  2–4-layer boards remain the reference material basis. Printed bench
+  fixtures/body mock-ups precede CNC ownership; selected outsourced
+  precision machining is allowed and requires separate actual quotations.
+  No mass-production tooling,
   certification campaign or outsourced yield framework is included.
 - Shutter full-aperture/speed/sync targets require actual installed tests.
-  A serviced donor may prove a prototype; it is not a qualified new
-  commercial supply or a transferred professional lifetime rating.
+  Owner direction, October 10, 2026: design our own shutter from the
+  ground up under [shutter.md](shutter.md), superseding donor-first and
+  complete-module procurement. Owner refinement selects direct VCA shutter
+  drive and prefers VCA mirror actuation for vibration control, superseding
+  exposure springs, release sears and separate cocking/return drives.
+  [mirror.md](mirror.md)
+  defines the mirror mechanism. Target 2 fps for the complete short-exposure
+  cycle, including real film advance, reset and returning live view.
+  Owner refinement, October 11, 2026 sets the 645 study endpoint at
+  1/4000 s and normal flash sync at 1/125 s, matching the historical
+  Contax 645 benchmark. These supersede 1/2000 s and the 1/60 sync goal/
+  1/30 fallback; slower settings remain development checkpoints, not
+  accepted lower product objectives. Qualify each larger-format derivative
+  independently. Favor measured durability/opacity over minimum blade
+  thickness; neither material nor thickness is selected.
 
 Native lenses, powered adapters, gaze/subject recognition and commercial
 lifetime/environmental qualifications remain separate. M and stopped-down
@@ -69,6 +87,15 @@ review—older compute assumptions are not grandfathered in.
 This scope expansion retains the single-MCU/screen-reading reset and
 supersedes bench-only costing. It establishes no validated hardware or
 firmware performance.
+
+**Owner investment staging — October 10, 2026:** resolve interface, optical,
+software and packaging risks with printed fixtures/mock-ups and necessary
+bench tools first. Buy selected precision parts from a shop when measured
+requirements demand them; defer eventual in-house CNC ownership. This
+supersedes a full-workshop-upfront assumption, not the complete-camera
+target or CNC 6061-T6 structural baseline. Shop handoff uses controlled
+models/drawings; NC code requires the shop's approved machine/postprocessor,
+tooling, workholding and inspection setup. See [staged workshop and handoff](build.md#staged-equipment-policy).
 
 ### Product and quality baseline
 
@@ -223,8 +250,8 @@ Primary-mirror up/down stops and position sensing remain essential.
 
 | Assembly | Included components | Critical requirements |
 | --- | --- | --- |
-| Opaque reflex mirror | Substrate/mount, pivots/bearings, actuator, position sensing, stops, damping, light control. | Repeatable down-position viewing geometry; full up-position clearance; service/calibration provisions. |
-| Focal-plane shutter | Mechanism, actuation, timing feedback where required, seals, electrical interface. | Controlled references to film plane/mount; verified timing; defined replacement procedure. Technology and performance envelope remain open. |
+| Opaque reflex mirror | Substrate/mount, pivots/bearings, VCA/current driver, angle feedback, endpoint retention, stops, damping and light control; compare side rotary drive with floor-mounted VCA/linkage for 645. | Repeatable down-position viewing geometry; full up-position clearance; measured vibration/settling and service/calibration under [mirror.md](mirror.md). Fixed pivot first; actual inertia, actuator and fit remain open. |
+| Focal-plane shutter | Custom two-curtain VCA study, two independent current drivers, guided packs, position feedback, retention, isolated emergency-energy store/safety override and seals. | Controlled references to film plane/mount; verified timing/coverage, power-loss closure, 2 fps cycle and replacement procedure under [shutter.md](shutter.md). Curtain construction and achieved performance remain open. |
 | Film gate / pressure system | Aperture mask, film-plane datum, pressure/flattening system, rails, stray-light control. | Format-specific dimensions and geometry; actual film/backing-paper validation; cleaning access; anti-scratch/anti-static treatments where justified. |
 | Matte focusing screen | Screen, holder/shims, image-plane datum, stray-light control. | Taking-lens image plane equivalent to film plane; full-field flatness; measured texture/light-loss effects. |
 | Relay / CMOS | Simple fixed reduction lens, one sensor above screen, carrier, references and light control. | Image the complete screen, not a separate AF path; centering/tilt, calibrated mapping and sufficient scene detail above screen texture. |
@@ -433,32 +460,234 @@ and link-budget gates. Full prototype menus/state are included; richer contact-s
 | Normal film-aware EVF | Communicate expected exposure for loaded film, selected EI, aperture, time, and applicable profile. | Avoid brightness normalization that hides expected underexposure. |
 | Low-Light Assist | Raise CMOS gain for composition and focus. | Explicit EVF indication; apparent brightness is not predicted film brightness. |
 | Optical DOF preview | Physically stop a body-controlled lens to working aperture; compensate viewing brightness if useful. | Actual optics rather than simulated digital blur; manual lens limitations remain visible. |
-| Long-exposure guidance | Show metered time, profile reciprocity-adjusted recommendation, and photographer-selected time separately. | Selection remains with photographer; identify profile/confidence assumptions and uncertainty from chemistry or scene change. |
+| Long-exposure brightness preview / guidance | Project measured scene illumination over the selected exposure time and render estimated exposure brightness in the EVF. Show metered time, profile reciprocity-adjusted recommendation, and photographer-selected time separately. | Assume steady illumination; selection remains with photographer. Identify profile/confidence assumptions and uncertainty from chemistry or scene change. |
 | Critical-exposure sequence | Raise mirror and allow settling before shutter opens. | Controlled acceleration/deceleration and vibration-sensor timing are studies; they do not replace structural stiffness, tripod technique, or measured mirror/shutter behavior. |
 
 Native-lens calibration can refine internal exposure values while keeping
 normal photographic semantics. M / Av / Tv / P remain defined in
 [section 2](#2-shooting-and-exposure-modes).
 
+### Long-exposure brightness preview
+
+**Owner clarification — October 10, 2026:** provide a preview of estimated
+exposure brightness so the photographer can judge whether the selected
+duration will render the scene as intended. This defines the visual scope
+of long-exposure prediction; it does not require motion accumulation,
+blur/light-trail prediction, or storing an exposure-length image sequence.
+
+**Required behavior:** while the mirror is down, reuse the viewing CMOS
+and its metering data. Estimate scene illumination from short sensor
+integrations with known duration and gain, then project it over the
+photographer-selected film exposure, assuming illumination remains steady.
+For example, a corrected linear 100 ms signal multiplied by 30, or a
+200 ms signal multiplied by 15, estimates the corresponding three-second
+integrated signal. These are examples, not fixed sensor modes or rates;
+the camera need not wait three seconds to present the estimate.
+
+Convert that projection through the calibrated viewing-to-film exposure
+relationship, selected EI and applicable film/profile response into EVF
+image brightness. Changing selected duration must change the preview;
+automatic viewing-sensor gain must not normalize away underexposure.
+Include reciprocity effects where supported by validated profile data;
+otherwise identify the estimate as uncorrected/uncertain. Preserve the
+separate metered, recommended and selected times and explicit Low-Light
+Assist behavior.
+
+**Implementation hypothesis:** use the current image with exposure scaling
+and a bounded response lookup table, optionally smoothing recent metering
+statistics. No full-color temporal accumulator or sequence buffer is
+required. Work from linearized, black-level-corrected measurements with
+known sensor gain and integration time, before display gamma/tone mapping.
+Calibrate screen/relay transmission, field shading and any difference
+between viewing and exposure aperture. Sensor charge is a measurement
+proxy, not film density or a guarantee of the developed/scanned appearance.
+Manufacturer context: [gain changes output brightness](https://docs.baslerweb.com/gain)
+and [gamma changes pixel-value mapping](https://docs.baslerweb.com/gamma).
+
+#### First-order projection equations
+
+These equations define the steady-light estimation model, not a validated
+sensor calibration or film-rendering prescription. Use a pixel or metering
+region `p` and sample `k`, with the following quantities:
+
+| Symbol | Meaning / units |
+| --- | --- |
+| `D[p,k]` | Linearized sensor output, digital counts, before display gamma/tone mapping. |
+| `B[p,k]` | Calibrated black/dark offset in the same output-count domain, for the actual gain, integration and temperature. |
+| `g[k]` | Calibrated total multiplicative sensor/output gain relative to the reference; dimensionless linear factor, not a dB value. |
+| `tau[k]` | Actual sensor integration duration, seconds. |
+| `K[p]` | Viewing-to-film photometric calibration, including screen/relay transmission and field shading; lux per gain-normalized count/second. Spectral/film-response limitations must be characterized. |
+| `a[k]` | Calibrated exposure-aperture versus viewing-aperture illumination ratio; dimensionless. Use 1 when the aperture is unchanged. |
+| `T` | Photographer-selected film exposure duration, seconds. |
+| `E_hat[p,k]` | Estimated illumination at the film plane during exposure, lux. |
+| `H_hat[p]` | Projected film exposure, lux-seconds. |
+
+$$
+\begin{aligned}
+q_{p,k} &= \frac{D_{p,k} - B_{p,k}}{g_k} \\
+\widehat{E}_{p,k} &= \frac{K_p\,a_k\,q_{p,k}}{\tau_k} \\
+\widehat{H}_p &= \widehat{E}_{p,k}\,T
+              = K_p\,a_k\,q_{p,k}\,\frac{T}{\tau_k} \\
+\mathrm{EVF}_p &= \operatorname{DisplayMap}\!\left(
+  \operatorname{FilmResponse}\!\left(
+    \widehat{H}_p, T, \mathrm{EI}, \mathrm{film\_profile}
+  \right)
+\right)
+\end{aligned}
+$$
+
+```text
+q[p,k]     = (D[p,k] - B[p,k]) / g[k]
+E_hat[p,k] = K[p] * a[k] * q[p,k] / tau[k]
+H_hat[p]   = E_hat[p,k] * T
+           = K[p] * a[k] * q[p,k] * (T / tau[k])
+
+EVF[p] = DisplayMap(FilmResponse(H_hat[p], T, EI, film_profile))
+```
+
+The grey box above is the plain-text version of the LaTeX equations.
+
+`FilmResponse` is a calibrated/qualified profile mapping or explicitly
+identified generic exposure rendition; it incorporates reciprocity where
+supported. `DisplayMap` provides the fixed rendering/tone/gamma convention
+for the preview, without automatically normalizing every exposure to the
+same brightness. Neither function is established by the linear sensor
+equation, and no universal reciprocity curve is assumed. Film ISO/EI does
+not change physical `H_hat`; EI affects metering and the response/rendering
+reference. Unknown profile/process behavior limits the appearance claim.
+
+For `T = 3 s`, `T / tau = 30` at `tau = 0.100 s`, or 15 at
+`tau = 0.200 s`. Doubling `T` doubles projected physical exposure under
+steady light (one stop); displayed brightness need not double after film
+response, reciprocity and display mapping. Where aperture changes, the
+first-order f-number estimate is `a = (N_view / N_exposure)^2`; actual
+transmission/aperture behavior must be calibrated. An unknown aperture
+change cannot be treated as a known ratio on a passive lens.
+
+If recent metering statistics are smoothed, normalize each sample for its
+own gain, duration and aperture before averaging valid measurements:
+
+$$
+\begin{aligned}
+\widehat{E}_{\mathrm{smoothed},\mathrm{region}}
+  &= \frac{\sum_k w_k\,\widehat{E}_{\mathrm{region},k}}
+           {\sum_k w_k} \\
+\widehat{H}_{\mathrm{region}}
+  &= \widehat{E}_{\mathrm{smoothed},\mathrm{region}}\,T
+\end{aligned}
+$$
+
+```text
+E_smoothed[region] = sum(w[k] * E_hat[region,k]) / sum(w[k])
+H_hat[region]      = E_smoothed[region] * T
+```
+
+The grey box above is the plain-text version of the LaTeX equations.
+
+Weights are nonnegative and their valid-sample sum must be positive.
+This optional bounded regional estimator does not require storing or
+averaging full image sequences. Render the current spatial image with its
+own calibrated normalization; regional statistics alone cannot reconstruct
+per-pixel scene detail. Reject/flag clipped, noise-dominated, stale or
+uncalibrated samples; multiplying them cannot recover missing information.
+
+#### Required integration-duration and sampling-frequency study
+
+**Open engineering study:** determine a measured acquisition and preview
+policy before freezing sensor modes or promising preview responsiveness.
+Integration duration, sample cadence, metering smoothing and EVF refresh
+are separate quantities:
+
+$$
+\begin{aligned}
+\Delta_{\mathrm{sample},k}
+  &= \mathrm{start\_time}_{k+1} - \mathrm{start\_time}_k \\
+f_{\mathrm{sample},k} &= \frac{1}{\Delta_{\mathrm{sample},k}}
+\end{aligned}
+$$
+
+```text
+delta_sample[k] = start_time[k+1] - start_time[k]
+f_sample[k]     = 1 / delta_sample[k]
+```
+
+The grey box above is the plain-text version of the LaTeX equations.
+
+A 100 ms integration is not automatically a 10 Hz sample stream; readout,
+dead time and the sensor's documented overlap/rolling-shutter behavior
+also constrain cadence. EVF panel refresh may repeat the latest image;
+it does not create fresh measurements. Track measurement age and actual
+integration/readout/display timestamps. Source context:
+[effective exposure duration](https://docs.baslerweb.com/exposure-time).
+
+| Study variable | Investigation / evidence |
+| --- | --- |
+| Integration and sample cadence | Begin with supported combinations spanning illustrative 10, 20, 50, 100 and 200 ms integrations and 2, 5, 10, 20 and 30 Hz acquisition. These are test candidates, not required modes; discard incompatible combinations and extend the range if low-light evidence requires it. |
+| Signal quality and calibration | Bright through dim steady scenes, multiple gains/apertures, field positions, temperature and selected film durations including 3 s. Measure exposure-estimate bias/error in stops, repeatability, clipping and minimum usable signal. Verify against an independent calibrated meter/film-plane reference, then representative real-film results. |
+| Temporal behavior | Apply measured illumination steps/ramps and change selected exposure time. Record first useful estimate, sample age, settling time, preview jitter and stale/unavailable behavior. A duration-only setting change should reuse the current valid measurement, rather than wait a full selected film exposure. |
+| Lighting variation / aliasing | Test stable sources, mains-related flicker under 50/60 Hz supply, PWM LED sources and mixed lighting at different sampling phases. Measure bias and visible oscillation; faster sampling alone is not an anti-flicker guarantee. See [manufacturer anti-flicker context](https://docs.baslerweb.com/auto-function-profile). |
+| Smoothing policy | Compare unsmoothed measurements with bounded regional windows/weights. Measure stability versus response delay, reject invalid inputs and clear obsolete statistics on incompatible scene/settings changes. Do not introduce full-color temporal accumulation. |
+| Viewing and camera load | Measure usable live-view/focus cadence, acquisition-to-EVF latency, CPU/RAM/DMA bandwidth and power with preview, peaking, UI and safety paths together. Test timer/interlock margin and fault shutdown under worst-case load. |
+
+Before choosing a default or adaptive policy, set acceptance bounds for
+exposure error, confidence floor, visible jitter, response/settling time,
+measurement age, minimum useful viewing cadence and compute/power margin.
+Those numerical bounds remain open requirements, not measured results.
+Select the lowest-cost policy that meets them, including low-light/flicker
+fallbacks and explicit low-confidence behavior. Retain exact sensor modes,
+timestamps, gain/offset calibration, raw statistics and load traces in a
+revisioned study report, for example
+`ABBE_645_Exposure_Preview_Sampling_Study_r01.md`. No sample frequency or
+integration duration is selected or qualified by this specification.
+
+**Validation still required:** demonstrate the preview against calibrated
+metering and real-film exposures across selected durations, EI, supported
+apertures and profiles. Check clipping, low-signal noise, illumination
+changes and gain transitions; show low confidence/unavailability when the
+input cannot support the estimate. Measure sample/update latency and the
+incremental MCU/RAM/DMA load alongside focus, UI and safe shutter timing.
+Once the mirror rises, the sensor loses the scene: this remains a
+pre-exposure projection, not ongoing monitoring of the film exposure.
+
 ## 6. Film transport
 
 ### Path and roll behavior
 
+**Latest 645 owner refinement, October 11, 2026:** use portrait framing,
+41.5 mm horizontal × 56 mm vertical, superseding the earlier landscape
+instruction. Select left supply → gate → right take-up. Each frame
+advances 41.5 mm plus qualified spacing; retain the 15–16-frame target
+subject to real-film start/path/end and spacing tests. The left/right
+sequence below is now the 645 baseline. The 67 study is unaffected.
+
 Supply spool → entry guides/light control → film gate → exit guides →
 take-up spool.
 
-- Automatic forward-only 120 transport; no rewind.
+- Automatic spool-to-spool 120 transport using industry-standard 120 spools.
 - Guided loading and initial-frame positioning.
 - Electronic frame count, accurate format spacing, end-of-roll detection,
   and defined final winding/completion state.
 - Measure actual film/backing-paper movement rather than assume distance
   from take-up motor revolutions; changing roll radius matters.
 
+The camera is supplied with one empty standard 120 take-up spool. With the
+back open and viewed from the rear, the supply spool is on the left and
+the take-up spool is on the right. The normal loading cycle is:
+
+1. Load a fresh 120 roll on the left and thread its backing-paper leader
+   onto the empty take-up spool on the right. The included spool receives
+   the first roll.
+2. Advance each frame automatically. After the final exposure, complete
+   winding the remaining film/backing paper onto the right-hand spool.
+3. Remove and secure the completed roll. Move the now-empty left-hand
+   supply spool to the right-hand take-up position, then load a fresh roll
+   on the left and repeat.
+
 ### Transport assembly breakdown
 
 | Subassembly | Included elements / requirements |
 | --- | --- |
-| Spool supports | Supply/take-up seats, retention/latches, 120 spool/backing-paper envelope, loading ergonomics, and light sealing. |
+| Spool supports | Industry-standard 120 supply/take-up spool seats, retention/latches, spool/backing-paper envelope, loading ergonomics, and light sealing; include one empty take-up spool with the camera. |
 | Film path | Guides, rollers, traction/capstan if used, gate interface, tension path, and light traps; prevent scratches, skew, curl instability, and stray light. |
 | Wind motor | Motor, reduction/transmission, coupling/clutch/compliance if justified, mounting datum, current interface, thermal path, and service replacement. |
 | Motion sensing | Prefer guide-roller measurement of real linear travel; encoder and relevant tension/current/door/latch/spool/end-of-roll sensing. |
@@ -467,6 +696,15 @@ take-up spool.
 Qualified spool/roller components, sensing, and motor-control interfaces
 should be common. Motor torque, gearing, geometry, and calibration may
 differ by format. Magnetic encoding remains a candidate technology.
+
+For 645, compare mechanical rotating seats/bearings, a keyed take-up
+insert, retractable spring-loaded loading seats and positive manual
+cam/lever latches. Retention holds the spool axially without stopping
+rotation. Supply tension may be passive; take-up receives the wind motor.
+Guide rollers rotate on captive bearings. Loading springs do not restore
+spring-driven shutter/mirror exposure. Owner-measured Pentax cavities are
+26 mm diameter × 69.56 mm axial; qualify films/spools and model seats,
+plunger/lock travel and coupling separately from this comparison cavity.
 
 ### Ownership and faults
 
@@ -481,7 +719,19 @@ automatic transport; the complete prototype must include and validate it.
 
 **Qualification:** representative films and backing papers, beginning/
 middle/end roll radii, temperature, humidity, battery states, slips/
-stalls, interrupted movement, and repeated loading/unloading.
+stalls, interrupted movement, representative standard 120 spools, and
+repeated loading/unloading with supply-to-take-up spool transfer.
+
+The compact 645 body study should shorten unnecessary film routing and
+reduce avoidable guide contacts/bends. Spool spacing does not determine
+the advance per frame: portrait 645 moves 41.5 mm plus spacing with
+left/right feed. Reduced power/wear is a hypothesis requiring measured tension,
+guide/bearing friction, energy per advance and scratch/endurance results.
+The r05 portrait/lateral comparison supersedes r04 landscape; earlier
+r03 geometry is historical rather than restored wholesale.
+[The 645 product study](ABBE_645_Product_Spec.md#body-shape-and-preliminary-dimensions)
+records the selected route and unqualified count/spacing. Do not release
+film-path CAD from the concept diagram or treat nominal pitch as measured.
 
 **Candidates:** [wind motors](ABBE_Component_Candidates.md#wind-motors),
 [motor drivers](ABBE_Component_Candidates.md#motor-drivers), and
@@ -517,7 +767,7 @@ and [standard bridges](ABBE_Component_Candidates.md#standard-interface-bridges).
 | Budget | B2/B3 rule |
 | --- | --- |
 | Acquisition | Documented reduced-resolution viewing mode; no full-resolution recording assumption. |
-| Processing | Contrast, peaking, minimal overlays and any required Bayer/color conversion must fit the measured MCU budget. |
+| Processing | Contrast, peaking, minimal overlays, exposure-brightness scaling/profile lookup and any required Bayer/color conversion must fit the measured MCU budget. No exposure-length image accumulation is required. |
 | Memory | Internal SRAM first; optional small static framebuffer memory. A native UXGA buffer may exceed on-chip SRAM. |
 | Display | Calculate actual pixel/blanking bandwidth, supported panel timings, refresh and scaling implementation. Bridges are not automatically scalers/ISPs. |
 | Timing | Instrument interrupt/DMA contention during mirror/shutter motion and fault injection. |
@@ -541,6 +791,29 @@ compute-power subsystem is removed.
 
 A film-motor stall/overcurrent must leave the MCU alive to disable the
 load, preserve state, assess film-position uncertainty, and report a fault.
+
+### Film-safe low-power shutdown
+
+Owner direction, October 10, 2026: close the body shutter before usable
+power runs out and retain gate coverage without continuous power. Start
+with 3% indicated battery charge reserved for shutdown as an unvalidated
+policy, increasing it when measured closure/persistence energy, voltage
+sag, temperature, aging or gauge uncertainty requires. Admit an exposure
+only with adequate completion plus safe-stop energy and peak-current
+margin; supervise long exposures/Bulb continuously. Inhibit further
+capture/advance/reset at the shutdown threshold, close/verify, record
+state and shed loads. An interrupted exposure remains explicitly uncertain.
+
+Independent undervoltage/watchdog closure and mechanical retention must
+protect against abrupt battery removal or protection cutoff as defined in
+[shutter.md](shutter.md#battery-reserve-and-film-safe-shutdown). An
+isolated electrical closing-energy store and hardwired/analog driver
+override must support VCA closure plus sensing/state persistence after
+pack removal. Size and monitor that store; inhibit opening if it is not
+ready. Simply removing coil current does not close a VCA shutter.
+Reserved pack charge cannot supply energy after disconnection. A physical jam can prevent
+closure and must remain a reported fault. These provisions use the same
+camera MCU and required power protection; they do not add a compute tier.
 
 ### USB-C and charging
 
@@ -609,6 +882,32 @@ grip skins do not carry primary lens loads or establish optical alignment.
 - Replaceable skins provide feel, sealing, and service without changing
   the primary load path.
 
+Owner refinement, October 10–11, 2026: the 645 must preserve useful finger
+space between the central forward projection and integrated right grip,
+including large-hand/glove use and actual lens-collar envelopes. Its
+30/35/40 mm channel comparisons and latest **sub-178 mm width objective**
+are format-specific. The r05 portrait/lateral outer study is 175 × 140 × 90 mm with a
+40 mm rear body, excluding mount ring/lens/eyecup; compare 85/90/95 mm
+depths. It supersedes the 220/205 mm body blocks as packaging direction,
+not demonstrated fit. The 33 mm right-grip / 23 mm clearance comparison and 26 mm roll cavities
+require actual mirror/shutter/pack/film-path and hand-fit work. The left
+support is now an integral 12 mm-wide × 5 mm-forward bump with texture
+or rubber coating, within the body width; it supersedes the optional
+15 mm outboard support. These are mock-up studies in
+[the 645 product spec](ABBE_645_Product_Spec.md#professional-grip-and-battery),
+not a common-body dimension, proved pack/film-path fit, validated hand-fit
+limit or drop rating.
+
+For the 645, owner directs using the floor space: first place the geared
+rotary film motor below the take-up spool and compare central-floor mirror
+VCA/linkage against side rotary actuation. Shutter drivers and isolated
+closing-energy hardware need separate rear-floor regions. Preserve tripod
+load paths, film/gate keep-outs, wiring, thermal and service clearances;
+no actuator dimensions or shared-volume fit are established. Relocation
+alone does not reduce the rear spool span. A narrower, taller shutter
+comparison is documented in the product and mechanism specifications;
+it has not replaced the current 175 mm outer-width study.
+
 ### CNC and volume economics
 
 The user-reported low-volume study establishes CNC aluminum as the
@@ -672,10 +971,28 @@ and operating environment.
 - Adapters have their own load, aperture/electrical, metadata, and
   qualification definitions. Legacy compatibility cannot compromise
   native optics or mount structure.
-- Body focal-plane shutter is the launch baseline; possible future leaf
-  shutters are an interoperability study.
+- Body focal-plane shutter remains the baseline. Owner direction,
+  October 10, 2026: design optional interoperability with native
+  leaf-shutter lenses now for higher qualified flash-sync speeds.
+  This supersedes deferring the interface; a physical leaf-shutter lens
+  remains a separately costed optional lens program.
 
 **Candidates:** [mount and adapter approaches](ABBE_Component_Candidates.md#mount-and-adapter-approaches).
+
+### Film-safe lens removal
+
+Sense lens/adapter release before unlocking, inhibit exposure and confirm
+body-shutter coverage before allowing removal. Keep the shutter covered
+with an empty/unlocked mount, including an unpowered body. A positive
+mechanical unlock constraint or equivalent interlock is required for
+passive adapters as well as native lenses; actual geometry remains open.
+Unknown closure keeps the mount locked pending fault/service recovery.
+Approved adapters must also protect any independent lens-side release;
+the body mount interlock alone cannot guard removal at a legacy bayonet.
+Removal during exposure aborts and records that frame as interrupted/
+uncertain. Lens absence detected after removal, a leaf shutter or the
+mirror alone cannot provide this protection. See
+[shutter.md](shutter.md#lens-removal-interlock) for sequencing and tests.
 
 ### Native-lens identity and calibration
 
@@ -685,11 +1002,30 @@ and operating environment.
 | Optical | Nominal/calibrated focal length, maximum aperture, transmission where measured. |
 | Aperture | Iris/aperture calibration curve and limits. |
 | Focus | Focus-position/distance mapping and lens-specific AF correction. |
-| Future exposure features | Shutter capability where implemented. |
+| Shutter capability | Focal-plane/leaf mode support, shutter state, duration limits, calibrated leaf-sync window versus aperture, trigger timing and versioned fault/abort behavior where implemented. |
 
 Photographers work in conventional f-number/exposure terms while internal
 algorithms use calibrated values. No permanent splitter exists that
 requires a change in aperture semantics.
+
+### Optional leaf-shutter interoperability
+
+Reserve a body fully-open state and deterministic native-lens shutter/
+flash interface under [shutter.md](shutter.md#optional-leaf-shutter-lens-mode).
+Close/confirm the leaf before opening the body shutter; use the leaf to
+time exposure; confirm body closure before reopening the leaf for viewing.
+Body closing protection and the single-MCU authority remain active.
+
+645 focal-plane sync has a 1/125 s design target; qualify 1/30 and 1/60 s
+as development checkpoints first. Curtain traversal and the measured
+flash window determine the achieved limit; missed targets remain explicit.
+Other formats retain separate performance studies and qualification.
+Leaf mode offers higher sync only within the qualified lens/flash range.
+Detect actual capability, expose supported mode/limits in the EVF and
+record the selected shutter mode in frame metadata. No silent mode/speed
+substitution follows a fault or missing capability. Validate its cycle
+overhead independently; leaf-mode 2 fps is not inherited from the body
+focal-plane timing budget.
 
 ### Ecosystem stewardship
 
@@ -786,6 +1122,13 @@ and reliability. It is not a launch requirement.
 
 ## 11. Verification and decisions
 
+Owner-corrected shutter endurance target is 100,000–150,000 cycles.
+This is a professional product design objective, not an achieved life
+claim. Define test conditions, sample/failure basis and service intervals
+under [shutter.md](shutter.md#endurance-target-and-qualification)
+before adopting or publishing a final rating. Commercial qualification
+remains separate from prototype material cash.
+
 ### Staged prototype evidence
 
 B2/B3 requires interface qualification, screen-derived focus agreement,
@@ -823,7 +1166,7 @@ intended volume is not production-ready.
 | --- | --- |
 | Sensor / pipeline | Low-quantity access, screen-grain rejection, sensor/bridge/MCU/display mode compatibility, fixed relay and measured latency. |
 | EVF / rear UI | Panel, eyepiece, diopter range, overlays, touch, refresh/color, power, and accessibility targets. |
-| Mechanisms | Motor, transmission, sensing, gate/pressure plate, mirror actuation, shutter speed/sync/life, and recovery limits. |
+| Mechanisms | Custom VCA shutter and preferred VCA primary mirror under shutter.md/mirror.md: bounded current/feedback, active braking, covered return, isolated shutdown energy, measured timing/registration and complete 2 fps; actuator sizing, geometry/materials, lifetime and recovery limits remain open. |
 | Battery / charging | Pack geometry, cell/capacity/current, connector, runtime, charge rate, thermal limits, removed-pack charging, hold-up behavior. |
 | Mount / lenses | Register/throat, protocol details, contacts, native optics, and adapter compatibility. |
 | Manufacturing | In-house CNC/print feasibility, controlled drawings/datums, tolerance checks, actual material orders and reusable fixtures; later finish/service planning. |

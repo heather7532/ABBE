@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron" compressed="false" type="device">
+  <diagram id="ABBE645ShutterPackagingR04" name="645 portrait VCA shutter packaging r04">
+    <mxGraphModel dx="1180" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="810" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="ABBE 645 | Portrait VCA shutter space study" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=28;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="24" width="1050" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Compact target: 130 × 100 × 16 • Earlier reservation: 130 × 110 × 24 • Dimensions in mm" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="69" width="1050" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="overall" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="140" y="180" width="520" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="cartridge-core" value="" style="rounded=0;arcSize=8;html=0;fillColor=#F1F5F9;strokeColor=#172B4D;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="200" width="400" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="left-mechanism" value="" style="rounded=0;arcSize=8;html=0;fillColor=#E2E8F0;strokeColor=#CBD5E1;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="148" y="512" width="384" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="right-mechanism" value="" style="rounded=0;arcSize=8;html=0;fillColor=#E2E8F0;strokeColor=#CBD5E1;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="148" y="208" width="384" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="top-storage" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FFF7ED;strokeColor=#FDBA74;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="148" y="288" width="108" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom-storage" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FFF7ED;strokeColor=#FDBA74;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="422" y="288" width="108" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="film-gate" value="" style="rounded=0;arcSize=8;html=0;fillColor=#E0F2FE;strokeColor=#0284C7;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="256" y="288" width="166" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="top-zone-label" value="Store /&#10;brake&#10;27 mm" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#B45309;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="343" width="55" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="top-blade-1" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FED7AA;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="207" y="306" width="9" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="top-blade-2" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FDBA74;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="212" y="309" width="9" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="top-blade-3" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FB923C;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="217" y="312" width="9" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="top-blade-4" value="" style="rounded=0;arcSize=8;html=0;fillColor=#F97316;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="222" y="315" width="9" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom-blade-1" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FED7AA;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="438" y="306" width="9" height="188" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom-blade-2" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FDBA74;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="443" y="309" width="9" height="182" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom-blade-3" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FB923C;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="448" y="312" width="9" height="176" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom-blade-4" value="" style="rounded=0;arcSize=8;html=0;fillColor=#F97316;strokeColor=#B45309;strokeWidth=1;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="453" y="315" width="9" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom-zone-label" value="Store /&#10;brake&#10;27 mm" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#B45309;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="465" y="343" width="63" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gate-label" value="Film aperture&#10;41.5 W × 56 H" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=17;fontColor=#075985;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="346" width="158" height="59" as="geometry" />
+        </mxCell>
+        <mxCell id="gate-detail" value="4 blades per curtain&#10;Horizontal travel →" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=11;fontColor=#075985;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="414" width="158" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="left-mechanism-label" value="Linkage / VCA / Feedback" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#172B4D;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="245" y="520" width="193" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="right-mechanism-label" value="Linkage / VCA / Feedback" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#172B4D;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="245" y="223" width="193" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="left-band-size" value="20 mm" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="549" width="55" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="right-band-size" value="20 mm" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="170" y="220" width="55" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="release-1" value="" style="rounded=1;arcSize=8;html=0;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="172" y="532" width="26" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="release-1-label" value="V1" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="172" y="532" width="26" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="release-2" value="" style="rounded=1;arcSize=8;html=0;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="228" width="26" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="release-2-label" value="V2" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="480" y="228" width="26" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="service-bay" value="" style="rounded=0;arcSize=8;html=0;fillColor=#ECFDF5;strokeColor=#047857;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="200" width="120" height="400" as="geometry" />
+        </mxCell>
+        <mxCell id="electronics-pocket" value="" style="rounded=1;arcSize=8;html=0;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="544" y="204" width="112" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="electronics-label" value="VCA drivers&#10;+ safety I/O&#10;30 × 30 × 8" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="546" y="211" width="108" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="energy-pocket" value="" style="rounded=1;arcSize=8;html=0;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=1.5;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="556" y="340" width="88" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="energy-label" value="Closing&#10;energy +&#10;safety&#10;22 × 60&#10;× 12*" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="558" y="356" width="84" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="overall-width" style="endArrow=open;startArrow=open;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="140" as="sourcePoint" />
+            <mxPoint x="660" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="width-ext-left" style="endArrow=none;startArrow=none;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="146" as="sourcePoint" />
+            <mxPoint x="140" y="177" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="width-ext-right" style="endArrow=none;startArrow=none;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="146" as="sourcePoint" />
+            <mxPoint x="660" y="177" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overall-width-label" value="130 mm width (unchanged)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="104" width="520" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="overall-height" style="endArrow=open;startArrow=open;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="98" y="180" as="sourcePoint" />
+            <mxPoint x="98" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="height-ext-top" style="endArrow=none;startArrow=none;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="180" as="sourcePoint" />
+            <mxPoint x="137" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="height-ext-bottom" style="endArrow=none;startArrow=none;html=0;strokeColor=#64748B;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="620" as="sourcePoint" />
+            <mxPoint x="137" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="overall-height-label" value="110 mm&#10;earlier" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="12" y="370" width="72" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="compact-height" style="endArrow=open;startArrow=open;html=0;strokeColor=#047857;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="118" y="200" as="sourcePoint" />
+            <mxPoint x="118" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="compact-height-label" value="100 mm&#10;target" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=13;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="300" width="75" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="earlier-outline-label" value="Dashed: earlier 110 mm height reservation" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="176" width="390" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="core-caption" value="Core: ~100 × 100 × 16&#10;Portrait / horizontal short-side travel" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172B4D;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="631" width="400" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="bay-caption" value="Compact bay&#10;30 × 100 × 16" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="532" y="631" width="138" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="depth-title" value="Depth comparison" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=22;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="775" y="181" width="335" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="depth-subtitle" value="Core stays 16 mm; bay shrinks if fit passes" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="775" y="218" width="335" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="core-depth" value="" style="rounded=0;arcSize=8;html=0;fillColor=#E2E8F0;strokeColor=#172B4D;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="269" width="128" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="core-depth-label" value="16 mm" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="269" width="128" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="core-depth-caption" value="Shutter core ahead of film gate" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172B4D;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="341" width="290" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="earlier-bay-depth" value="" style="rounded=0;arcSize=8;html=0;fillColor=#FFFFFF;strokeColor=#94A3B8;strokeWidth=1.5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="800" y="388" width="192" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="bay-depth" value="" style="rounded=0;arcSize=8;html=0;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=2;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="395" width="128" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="bay-depth-label" value="16 mm*" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=20;fontColor=#047857;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="395" width="128" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="bay-depth-caption" value="Bay target 16 mm; dashed outline 24 mm" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#047857;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="800" y="469" width="290" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="depth-note" value="* Unproved fit: size the VCAs,&#10;feedback and emergency store.&#10;Former motor pocket removed;&#10;no thinner-blade assumption." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="775" y="516" width="337" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="footer-rule" style="endArrow=none;startArrow=none;html=0;strokeColor=#CBD5E1;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="64" y="697" as="sourcePoint" />
+            <mxPoint x="1110" y="697" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="concept-note" value="PACKAGING HYPOTHESIS • 10 mm less height / 8 mm less bay depth if fit passes • No released CAD" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=16;fontColor=#172B4D;fontStyle=1;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="710" width="1046" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="exclusions" value="Film motor, mirror actuator, battery, film compartment and camera MCU are separate. Side bay is a reference." style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="746" width="1046" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="CONFIDENTIAL / PROPRIETARY • Heather Gulledge / Alpenlogic, LLC • r04 • October 11, 2026" style="text;html=0;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacing=0;fontFamily=Arial;fontSize=12;fontColor=#64748B;fontStyle=0;rotation=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="777" width="1046" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

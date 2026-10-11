@@ -321,7 +321,7 @@ The camera should provide:
 -   accurate 6×7 frame spacing
 -   electronic frame count
 -   end-of-roll detection
--   roll rewind/wind completion behavior appropriate to 120 film
+-   end-of-roll winding completion onto the take-up spool
 -   transport diagnostics
 
 Film transport reliability and film flatness are critical professional
